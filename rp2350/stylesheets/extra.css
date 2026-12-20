@@ -1,0 +1,62 @@
+:root {
+  --md-primary-fg-color: #141414;
+  --md-primary-fg-color--light: #2a2a28;
+  --md-primary-fg-color--dark: #0c0c0c;
+  --md-accent-fg-color: #3a35d6;
+  --md-typeset-a-color: #241f9a;
+}
+
+[data-md-color-scheme="default"] {
+  --md-default-bg-color: #f6f3ec;
+  --md-default-fg-color: #161513;
+  --md-code-bg-color: #fffdf8;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-default-bg-color: #12141a;
+  --md-default-fg-color: #f4efe4;
+  --md-code-bg-color: #1c2030;
+  --md-typeset-a-color: #d6ff3f;
+}
+
+.md-header {
+  border-bottom: 4px solid #3a35d6;
+}
+
+.md-typeset h1 {
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.hk-hero {
+  padding: 1.4rem 1.5rem 1.2rem;
+  margin: 0 0 1.4rem;
+  background: #141414;
+  color: #f4efe4;
+  border-bottom: 6px solid #d6ff3f;
+}
+
+.hk-hero h1,
+.hk-hero p {
+  color: #f4efe4;
+}
+
+.hk-kicker {
+  margin: 0;
+  letter-spacing: 0.22em;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #d6ff3f;
+}
+
+.hk-pin {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.hk-pin th,
+.hk-pin td {
+  border-bottom: 1px solid #d9d0be;
+  padding: 0.45rem 0.6rem;
+  text-align: left;
+}

@@ -22,8 +22,8 @@
     h2 { margin: 0 0 8px; }
     a.btn { display: inline-block; margin: 8px 8px 0 0; padding: 10px 14px; border-radius: 8px; text-decoration: none; font-weight: 700; }
     .primary { background: #3a35d6; color: #fff; }
+    .rpbtn { background: #e07a14; color: #fff; }
     .ghost { background: #141414; color: #d6ff3f; }
-    .soon { background: #fff1df; color: #8a3d00; }
     ul { padding-left: 18px; line-height: 1.6; }
     footer { padding: 0 7vw 32px; color: #5c574e; }
     @media (max-width: 800px) { .boards { grid-template-columns: 1fr; } h1 { font-size: 40px; } }
@@ -36,7 +36,7 @@
       <header>
         <p class="kicker">HACKKEY</p>
         <h1>Open a board folder.</h1>
-        <p>ESP32-S3 firmware, Signal Desk, pinout, and 40 Arduino examples live in <strong>HackKey_ESP32</strong>. The <strong>HackKey_RP2350</strong> folder is reserved for the serial board.</p>
+        <p>ESP32-S3 firmware, Signal Desk, pinout, and 40 Arduino examples live in <strong>HackKey_ESP32</strong>. RP2350 firmware, the serial console, pinout, and 26 Arduino examples live in <strong>HackKey_RP2350</strong>.</p>
       </header>
       <main>
         <div class="boards">
@@ -53,8 +53,15 @@
           </article>
           <article class="rp">
             <h2>HackKey RP2350</h2>
-            <p>This folder is reserved. Firmware and examples will be added here.</p>
-            <a class="btn soon" href="https://github.com/BenTechies/HackKey/tree/main/HackKey_RP2350">Open the RP2350 folder</a>
+            <p>USB HID, one status LED, microSD, and the USB serial console. This MCU has no Wi-Fi and no BLE.</p>
+            <ul>
+              <li>Status LED on GP25</li>
+              <li>microSD on GP16–GP19</li>
+              <li>Button on GP9</li>
+              <li>Serial console at 115200</li>
+            </ul>
+            <a class="btn rpbtn" href="rp2350/">Open the RP2350 guide</a>
+            <a class="btn ghost" href="https://github.com/BenTechies/HackKey/tree/main/HackKey_RP2350">Browse RP2350 files</a>
           </article>
         </div>
       </main>
