@@ -1054,7 +1054,7 @@
 
 
 <h1 id="arduino-examples">Arduino examples<a class="headerlink" href="#arduino-examples" title="Permanent link">&para;</a></h1>
-<p>The library ships <strong>49</strong> sketches. Each sketch is a complete program. Upload one at a time.</p>
+<p>The library ships <strong>40</strong> sketches. Each sketch is a complete program. Upload one at a time.</p>
 <h2 id="install-and-run">Install and run<a class="headerlink" href="#install-and-run" title="Permanent link">&para;</a></h2>
 <ol>
 <li>Copy <code>HackKey_ESP32/HackKey_ESP32/library/HackKey</code> to <code>Documents/Arduino/libraries/HackKey</code>.</li>
@@ -1192,14 +1192,10 @@
 <td><code>04_BLE/BLE_Advertise</code></td>
 <td>Advertises the HackKey name</td>
 </tr>
-<tr>
-<td><code>04_BLE/BLE_Contact_Card_GATT</code></td>
-<td>Serves a contact record over GATT</td>
-</tr>
 </tbody>
 </table>
 <h2 id="usb-hid">USB HID<a class="headerlink" href="#usb-hid" title="Permanent link">&para;</a></h2>
-<p>These sketches need <strong>USB Mode = USB-OTG (TinyUSB)</strong> and a text field focused on the host PC.</p>
+<p>These sketches need <strong>USB Mode = USB-OTG (TinyUSB)</strong>. Plug the HackKey cable or dongle into the host PC. Typing sketches need a focused text field.</p>
 <table>
 <thead>
 <tr>
@@ -1208,6 +1204,18 @@
 </tr>
 </thead>
 <tbody>
+<tr>
+<td><code>05_USB_HID/HID_Plug_Ready</code></td>
+<td>Confirms the cable or dongle enumerated, with no keystrokes</td>
+</tr>
+<tr>
+<td><code>05_USB_HID/HID_Arm_Then_Type</code></td>
+<td>Stays silent until BOOT is held, then types one line</td>
+</tr>
+<tr>
+<td><code>05_USB_HID/HID_Serial_Bridge</code></td>
+<td>Types a Serial Monitor line on the host</td>
+</tr>
 <tr>
 <td><code>05_USB_HID/HID_Type_Hello</code></td>
 <td>Types a short string</td>
@@ -1239,22 +1247,6 @@
 <tr>
 <td><code>05_USB_HID/HID_Desk_Remote</code></td>
 <td>Desk shortcuts</td>
-</tr>
-<tr>
-<td><code>05_USB_HID/HID_Presentation_Clicker</code></td>
-<td>Next and previous slide</td>
-</tr>
-<tr>
-<td><code>05_USB_HID/HID_Meeting_Notes</code></td>
-<td>Types a meeting note</td>
-</tr>
-<tr>
-<td><code>05_USB_HID/HID_Email_Signature</code></td>
-<td>Types a signature block</td>
-</tr>
-<tr>
-<td><code>05_USB_HID/HID_Copy_Contact</code></td>
-<td>Types a contact line</td>
 </tr>
 <tr>
 <td><code>05_USB_HID/HID_Lock_And_Screenshot</code></td>
@@ -1297,34 +1289,6 @@
 <tr>
 <td><code>06_RealLife/Desk_Status_Light</code></td>
 <td>Desk light from the BOOT button</td>
-</tr>
-<tr>
-<td><code>06_RealLife/WiFi_Guest_Portal</code></td>
-<td>Guest Wi-Fi page</td>
-</tr>
-<tr>
-<td><code>06_RealLife/Guest_Network_Card</code></td>
-<td>Prints guest network details</td>
-</tr>
-<tr>
-<td><code>06_RealLife/BLE_Business_Card</code></td>
-<td>Bluetooth contact advertisement</td>
-</tr>
-<tr>
-<td><code>06_RealLife/Conference_Intro</code></td>
-<td>Types a short introduction</td>
-</tr>
-<tr>
-<td><code>06_RealLife/Meeting_Link</code></td>
-<td>Opens a meeting link</td>
-</tr>
-<tr>
-<td><code>06_RealLife/Standup_Notes</code></td>
-<td>Types standup notes</td>
-</tr>
-<tr>
-<td><code>06_RealLife/Break_Note</code></td>
-<td>Shows a break note on the host</td>
 </tr>
 </tbody>
 </table>
