@@ -14,10 +14,10 @@ Standalone sketches for **custom development** — each maps to a feature in the
 |--------|--------|
 | `00_Start_Here` | Map + template for your own app |
 | `03_WiFi` | Scan, AP, portal, monitor, karma, capture |
-| `04_BLE` | Scan, advertise, GATT contact card |
-| `05_USB_HID` | Keyboard/mouse/media, OS menu, desk remote, Ducky Script, presentation & meeting templates |
+| `04_BLE` | Scan and advertise |
+| `05_USB_HID` | Cable and dongle plug-in, arm-then-type, serial bridge, keyboard, mouse, media, Ducky Script |
 | `05_Storage` | microSD mount and export folders |
-| `07_System` | Profile, modes, diagnostics, logs, factory reset |
+| `07_System` | Diagnostics, logs, factory reset |
 
 ## Every sketch header includes
 
@@ -29,7 +29,7 @@ Standalone sketches for **custom development** — each maps to a feature in the
 
 Upload **one example at a time** (Wi-Fi and HID sketches change USB/Wi-Fi mode).
 
-**Count:** 72 `.ino` files — full table in [`../EXAMPLES.md`](../EXAMPLES.md). RP2350-only flows live under `05_USB_HID` and `06_RealLife` (use `#include <HackKeyUsb.h>`).
+**Count:** 40 `.ino` files — full table in [`../EXAMPLES.md`](../EXAMPLES.md). USB HID sketches use `#include <HackKeyUsb.h>`.
 
 ## Full product firmware
 

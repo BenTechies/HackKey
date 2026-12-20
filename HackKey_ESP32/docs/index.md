@@ -31,7 +31,7 @@ Change the password and PIN in `HackKey_ESP32/HackKey_ESP32/config/user_config.h
 | Folder | Contents |
 |--------|----------|
 | `HackKey_ESP32/HackKey_ESP32/` | Full firmware sketch, drivers, embedded Signal Desk |
-| `HackKey_ESP32/HackKey_ESP32/library/HackKey/` | Arduino library and 49 example sketches |
+| `HackKey_ESP32/HackKey_ESP32/library/HackKey/` | Arduino library and 40 example sketches |
 | `HackKey_ESP32/hackkey-web-ui/` | Editable copy of the browser console |
 | `HackKey_ESP32/docs/` | This guide |
 
@@ -54,7 +54,7 @@ Full wiring notes: [Pinout](hardware/pinout.md).
 1. [Getting started](getting-started.md) — tools and board settings
 2. [Flash the firmware](flash.md) — upload and confirm the boot log
 3. [Open Signal Desk](console.md) — pages on the phone and the computer
-4. [Examples](examples.md) — 49 sketches, one feature at a time
+4. [Examples](examples.md) — 40 sketches, one feature at a time
 5. [Authorized use](authorized-use.md) — lab rules before any transmit test
 
 Wi-Fi is 2.4 GHz only. Transmit labs are for networks and computers you own or have written permission to test.

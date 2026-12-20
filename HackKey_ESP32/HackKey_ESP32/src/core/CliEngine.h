@@ -69,9 +69,6 @@ private:
   void printBleScan();
   void printBleAdvertiseStart(const String& args);
   void printBleAdvertiseStop();
-  void printBleContactStart();
-  void printBleContactStop();
-  void printBleContactRefresh();
   void printHidStatus();
   void printHidOsSet(const String& name);
   void printHidRun(const String& args);

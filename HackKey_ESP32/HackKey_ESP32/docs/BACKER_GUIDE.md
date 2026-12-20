@@ -61,7 +61,7 @@ Details: [SERIAL_AND_LOGGING.md](SERIAL_AND_LOGGING.md).
 
 ## Custom code
 
-Use **File → Examples → HackKey**. There are **49** sketches. See [EXAMPLES.md](../library/HackKey/EXAMPLES.md).
+Use **File → Examples → HackKey**. There are **40** sketches. See [EXAMPLES.md](../library/HackKey/EXAMPLES.md).
 
 ## Help
 

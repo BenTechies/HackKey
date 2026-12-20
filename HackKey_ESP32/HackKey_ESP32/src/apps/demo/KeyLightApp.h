@@ -14,5 +14,3 @@ public:
 };
 
 extern KeyLightApp KeyLight;
-
-String buildVcard(const HackKeyConfig& config);

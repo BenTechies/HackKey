@@ -154,10 +154,6 @@ const HackKeyApi = (() => {
     bleScanLast: () => get('/api/ble/scan/last'),
     bleAdvertiseStart: (p) => post('/api/ble/advertise/start', enc(p)),
     bleAdvertiseStop: () => post('/api/ble/advertise/stop'),
-    bleContactStart: () => post('/api/ble/contact/start'),
-    bleContactStop: () => post('/api/ble/contact/stop'),
-    bleContactRefresh: () => post('/api/ble/contact/refresh'),
-
     // HID
     hidStatus: () => get('/api/hid/status'),
     hidDevice: (p) => post('/api/hid/device', enc(p)),

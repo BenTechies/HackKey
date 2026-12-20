@@ -24,7 +24,7 @@ private:
   void handleModesGetApi();
   void handleLabUnlockApi();
   void handleRootRoute();
-  void handleBusinessProfile();
+  void handlePortalPage();
   void handleLabConsoleUi();
   void handleProfilePublicApi();
   bool hasLabSession() const;
@@ -90,9 +90,6 @@ private:
   void handleBleLastScanApi();
   void handleBleAdvertiseStartApi();
   void handleBleAdvertiseStopApi();
-  void handleBleContactStartApi();
-  void handleBleContactStopApi();
-  void handleBleContactRefreshApi();
   void handleHidDeviceApi();
   void handleHidStatusApi();
   void handleHidOsApi();

@@ -6,8 +6,6 @@
 #include "../../core/StorageManager.h"
 #include "../../platform/hal/HalBle.h"
 #include "../../platform/telemetry/StatusLed.h"
-#include "BleContactCardApp.h"
-
 #include <BLEDevice.h>
 #include <BLEUtils.h>
 
@@ -30,11 +28,6 @@ bool BleLabApp::saveScan(const BleScanResult& result) {
 
 BleScanResult BleLabApp::scanOnce(uint8_t seconds) {
   BleScanResult result;
-
-  if (BleContactCard.isActive()) {
-    strncpy(result.error, "Stop BLE contact card first", sizeof(result.error) - 1);
-    return result;
-  }
 
   if (seconds == 0) {
     seconds = 5;
@@ -93,10 +86,6 @@ BleAdvertiseResult BleLabApp::startAdvertise(const char* labPin, const char* nam
   BleAdvertiseResult result;
 
   if (!checkPin(labPin, result.error, sizeof(result.error))) {
-    return result;
-  }
-  if (BleContactCard.isActive()) {
-    strncpy(result.error, "Stop BLE contact card first", sizeof(result.error) - 1);
     return result;
   }
   if (!name || name[0] == '\0') {

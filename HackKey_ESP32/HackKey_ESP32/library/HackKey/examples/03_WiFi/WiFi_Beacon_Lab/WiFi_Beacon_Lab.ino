@@ -27,7 +27,7 @@
 #include <esp_wifi.h>
 
 static const char* kLabPin = "1234";  // EDIT ME
-static const char* kSsids[] = {"HackKey Demo", "Guest_WiFi", "Free_Internet"};
+static const char* kSsids[] = {"HackKey Demo", "Lab_WiFi", "Free_Internet"};
 static const uint8_t kSsidCount = 3;
 static const uint8_t kChannels[] = {1, 6, 11};
 

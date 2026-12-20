@@ -619,9 +619,9 @@
   $('#train-template')?.addEventListener('change', () => {
     const t = parseInt($('#train-template').value, 10);
     const presets = {
-      0: ['Guest_WiFi', 'Sign in to Wi-Fi', 'Enter your details to access the internet.'],
+      0: ['Lab_WiFi', 'Sign in to Wi-Fi', 'Enter your details to access the internet.'],
       1: ['Corp_Network', 'Network Authentication', 'Your organization requires sign-in before internet access.'],
-      2: ['Hotel_Guest', 'Welcome — Hotel Wi-Fi', 'Enter your room number and last name to connect.'],
+      2: ['Lab_Open', 'Welcome — Lab Wi-Fi', 'Enter the lab code to connect.'],
       3: ['HomeRouter', 'Router Firmware Update', 'A critical security update is available. Enter admin credentials to continue.'],
       4: ['SecureBrowse', 'Browser Plugin Required', 'Install the security plugin to continue browsing safely.'],
       5: ['Sign-In', 'Sign in to continue', 'Use your account to access this network.'],
@@ -1080,10 +1080,6 @@ ENTER
     renderBleScan(d.devices || []);
     msg($('#ble-msg'), `Found ${(d.devices || []).length} devices`, true);
   });
-  $('#btn-ble-refresh')?.addEventListener('click', async () => {
-    const d = await HackKeyApi.bleContactRefresh();
-    msg($('#ble-msg'), d.success !== false ? 'Profile refreshed on BLE' : (d.error || 'Failed'), d.success !== false);
-  });
   $('#btn-ble-adv-start')?.addEventListener('click', async () => {
     const d = await HackKeyApi.bleAdvertiseStart({ pin: pin(), name: $('#ble-name').value || 'HackKey' });
     msg($('#ble-msg'), d.success ? 'Advertising started' : (d.error || 'Failed'), d.success);
@@ -1094,17 +1090,6 @@ ENTER
     msg($('#ble-msg'), 'Advertising stopped', true);
     loadBle();
   });
-  $('#btn-ble-contact')?.addEventListener('click', async () => {
-    const d = await HackKeyApi.bleContactStart();
-    msg($('#ble-msg'), d.success !== false ? 'Contact card active' : (d.error || 'Failed'), d.success !== false);
-    loadBle();
-  });
-  $('#btn-ble-contact-stop')?.addEventListener('click', async () => {
-    await HackKeyApi.bleContactStop();
-    msg($('#ble-msg'), 'Contact card stopped', true);
-    loadBle();
-  });
-
   // Terminal
   const termHistory = [];
   let termHistIdx = -1;

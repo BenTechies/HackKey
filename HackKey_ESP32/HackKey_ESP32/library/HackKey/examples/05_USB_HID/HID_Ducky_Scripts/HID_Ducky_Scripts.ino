@@ -10,9 +10,8 @@
  * Pick the OS with w, m, or l. The button cycles it.
  *   1 hello      open notes and type a greeting
  *   2 website    open kUrl
- *   3 standup    open notes and type a standup
+ *   3 labnote    open notes and type a lab line
  *   4 lock       lock this PC
- *   5 signature  type a signature into the window you focus
  *   d            list /ducky on the microSD card
  *   run name.txt run that file from /ducky
  *
@@ -103,22 +102,16 @@ void buildWebsite() {
            Host.osName(), launcher(), kUrl);
 }
 
-void buildStandup() {
+void buildLabNote() {
   snprintf(gScript, sizeof(gScript),
-           "REM Standup notes on %s\n"
+           "REM Lab note on %s\n"
            "%s\n"
            "DELAY 700\n"
            "STRING %s\n"
            "ENTER\n"
            "DELAY 900\n"
-           "STRINGLN Standup â€” %s\n"
-           "STRINGLN Yesterday:\n"
-           "STRINGLN - \n"
-           "STRINGLN Today:\n"
-           "STRINGLN - \n"
-           "STRINGLN Blockers:\n"
-           "STRINGLN - \n",
-           Host.osName(), launcher(), notesApp(), kName);
+           "STRINGLN HackKey lab note\n",
+           Host.osName(), launcher(), notesApp());
 }
 
 void buildLock() {
@@ -129,15 +122,6 @@ void buildLock() {
   } else {
     snprintf(gScript, sizeof(gScript), "REM Lock Windows\nGUI l\n");
   }
-}
-
-void buildSignature() {
-  snprintf(gScript, sizeof(gScript),
-           "REM Type into the window you already focused\n"
-           "STRINGLN %s\n"
-           "STRINGLN Security Researcher\n"
-           "STRINGLN %s\n",
-           kName, kUrl);
 }
 
 bool runCurrent(const char* title) {
@@ -181,24 +165,22 @@ void seedSdScripts() {
     Host.setOs(os);
     char helloName[32];
     char siteName[32];
-    char standupName[32];
+    char noteName[32];
     char lockName[32];
     snprintf(helloName, sizeof(helloName), "hello-%s.txt", osTag());
     snprintf(siteName, sizeof(siteName), "website-%s.txt", osTag());
-    snprintf(standupName, sizeof(standupName), "standup-%s.txt", osTag());
+    snprintf(noteName, sizeof(noteName), "labnote-%s.txt", osTag());
     snprintf(lockName, sizeof(lockName), "lock-%s.txt", osTag());
     buildHello();
     seedFile(helloName, gScript);
     buildWebsite();
     seedFile(siteName, gScript);
-    buildStandup();
-    seedFile(standupName, gScript);
+    buildLabNote();
+    seedFile(noteName, gScript);
     buildLock();
     seedFile(lockName, gScript);
   }
   Host.setOs(saved);
-  buildSignature();
-  seedFile("signature.txt", gScript);
   showOs();
 }
 
@@ -233,7 +215,7 @@ void runSdFile(const char* name) {
 
 void printHelp() {
   Serial.println();
-  Serial.println("1 hello   2 website   3 standup   4 lock   5 signature");
+  Serial.println("1 hello   2 website   3 labnote   4 lock");
   Serial.println("w/m/l or short press = OS");
   Serial.println("d = list /ducky    run filename.txt = run an SD script");
 }
@@ -300,14 +282,11 @@ haveLine:
     buildWebsite();
     runCurrent("website");
   } else if (strcmp(line, "3") == 0) {
-    buildStandup();
-    runCurrent("standup");
+    buildLabNote();
+    runCurrent("labnote");
   } else if (strcmp(line, "4") == 0) {
     buildLock();
     runCurrent("lock");
-  } else if (strcmp(line, "5") == 0) {
-    buildSignature();
-    runCurrent("signature");
   } else if (strcmp(line, "d") == 0 || strcmp(line, "D") == 0) {
     if (HackSd.isMounted()) {
       HackSd.printListing("/ducky", Serial);

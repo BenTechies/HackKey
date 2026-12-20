@@ -96,7 +96,7 @@ String WifiBeaconApp::readSavedSsids() const {
     return built;
   }
 
-  return "HackKey Demo\nGuest_WiFi\nFree_Internet\n";
+  return "HackKey Demo\nLab_WiFi\nFree_Internet\n";
 }
 
 int WifiBeaconApp::buildBeaconFrame(uint8_t* frame, const uint8_t* mac, const char* ssid) const {

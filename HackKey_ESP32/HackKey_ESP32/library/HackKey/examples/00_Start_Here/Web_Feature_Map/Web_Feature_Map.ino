@@ -47,9 +47,10 @@ void setup() {
   Serial.println("Probe_Sniff, Deauth_Demo, Karma_Lab, EAPOL_Capture");
 
   section("-- 04_BLE --");
-  Serial.println("Scanner, Advertise, Contact_Card_GATT");
+  Serial.println("Scanner, Advertise");
 
   section("-- 05_USB_HID (TinyUSB) --");
+  Serial.println("Plug_Ready, Arm_Then_Type, Serial_Bridge");
   Serial.println("Type_Hello, Open_Website, Apps_And_Lock");
   Serial.println("Media_Keys, Mouse_Control, Key_Press");
 
@@ -57,8 +58,7 @@ void setup() {
   Serial.println("SD_Card_Info, SD_Lab_Folders");
 
   section("-- 06_RealLife --");
-  Serial.println("WiFi_Guest_Portal, Conference_Intro");
-  Serial.println("BLE_Business_Card, Desk_Status_Light");
+  Serial.println("Desk_Status_Light");
 
   section("-- 07_System --");
   Serial.println("Diagnostics_Self_Test, Activity_Log_Demo, Factory_Reset");

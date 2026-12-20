@@ -30,9 +30,4 @@ Optional: **Tools → ESP32 Sketch Data Upload** after sync to mirror files into
 
 Serve `www/` with any static file server. API calls must target a live HackKey (or a dev proxy to `192.168.4.1`).
 
-## Device modes
-
-- **Business** — profile portal until Lab PIN unlock
-- **Lab** — full console (Monitor, Capture, HID, training scenarios)
-
 Lab PIN and storage tier (`flash` vs `full`) come from `/api/status`.

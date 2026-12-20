@@ -4,7 +4,7 @@
 
 - Full HackKey ESP32-S3 firmware (Signal Desk lab console)
 - Embedded Key Console web UI (sync via `scripts/sync-web-ui.ps1`)
-- Arduino library + **49 examples** under `library/HackKey/examples/` (Signal Desk map, factory reset, HID flows — see `EXAMPLES.md`, `docs/CUSTOM_DEVELOPMENT.md`)
+- Arduino library + **40 examples** under `library/HackKey/examples/` (Signal Desk map, factory reset, HID flows — see `EXAMPLES.md`, `docs/CUSTOM_DEVELOPMENT.md`)
 - Flash **and** SD storage paths (exports SD-only)
 
 ## Not included in this repo folder

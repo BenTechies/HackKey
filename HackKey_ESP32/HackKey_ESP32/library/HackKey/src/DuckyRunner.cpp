@@ -3,6 +3,7 @@
 #include "HidHost.h"
 
 #include "HalUsbHid.h"
+#include "USBHIDKeyboard.h"
 #include <cstring>
 
 DuckyRunner Ducky;

@@ -5,13 +5,13 @@ A field desk for Wi-Fi, Bluetooth, USB HID, and one status LED.
 [![License MIT](https://img.shields.io/badge/license-MIT-141414?style=flat-square&labelColor=d6ff3f&color=141414)](LICENSE)
 [![ESP32-S3 1.0.0](https://img.shields.io/badge/ESP32--S3-1.0.0-3a35d6?style=flat-square)](HackKey_ESP32/)
 [![RP2350 reserved](https://img.shields.io/badge/RP2350-folder%20reserved-e07a14?style=flat-square)](HackKey_RP2350/)
-[![49 examples](https://img.shields.io/badge/examples-49-0f9d8a?style=flat-square)](HackKey_ESP32/HackKey_ESP32/library/HackKey/EXAMPLES.md)
+[![40 examples](https://img.shields.io/badge/examples-40-0f9d8a?style=flat-square)](HackKey_ESP32/HackKey_ESP32/library/HackKey/EXAMPLES.md)
 [![ESP32 guide](https://img.shields.io/badge/guide-ESP32-3a35d6?style=flat-square)](https://bentechies.github.io/HackKey/esp32/)
 [![Pages home](https://img.shields.io/badge/pages-HackKey-141414?style=flat-square&labelColor=d6ff3f)](https://bentechies.github.io/HackKey/)
 
 ![HackKey signal desk](docs/assets/hero.svg)
 
-ESP32-S3 firmware, Signal Desk, and the 49 Arduino examples live only in [`HackKey_ESP32/`](HackKey_ESP32/). The serial board package will be added in [`HackKey_RP2350/`](HackKey_RP2350/).
+ESP32-S3 firmware, Signal Desk, and the 40 Arduino examples live only in [`HackKey_ESP32/`](HackKey_ESP32/). The serial board package will be added in [`HackKey_RP2350/`](HackKey_RP2350/).
 
 | | ESP32-S3 | RP2350 |
 |---|---|---|
@@ -71,10 +71,10 @@ Copy [`HackKey_ESP32/HackKey_ESP32/library/HackKey`](HackKey_ESP32/HackKey_ESP32
 | `00_Start_Here` | Feature map and a blank template |
 | `01_Basics` | Status LED and BOOT button |
 | `03_WiFi` | Access point, scan, portal, and PIN-gated labs |
-| `04_BLE` | Scan, advertise, GATT contact card |
-| `05_USB_HID` | Keyboard, mouse, media keys, Ducky Script |
+| `04_BLE` | Scan and advertise |
+| `05_USB_HID` | Cable and dongle plug-in, keyboard, mouse, media keys, Ducky Script |
 | `05_Storage` | SD card info and lab folders |
-| `06_RealLife` | Desk light, guest page, meeting notes |
+| `06_RealLife` | Desk status light |
 | `07_System` | Diagnostics, activity log, factory reset |
 
 Every example header names **HackKey**. Catalog: [examples guide](https://bentechies.github.io/HackKey/esp32/examples/).

@@ -1,6 +1,6 @@
 # Arduino examples
 
-The library ships **49** sketches. Each sketch is a complete program. Upload one at a time.
+The library ships **40** sketches. Each sketch is a complete program. Upload one at a time.
 
 ## Install and run
 
@@ -55,14 +55,16 @@ Transmit sketches are for networks and computers you own or are authorized to te
 |--------|----------------|
 | `04_BLE/BLE_Scanner` | Lists nearby Bluetooth advertisements |
 | `04_BLE/BLE_Advertise` | Advertises the HackKey name |
-| `04_BLE/BLE_Contact_Card_GATT` | Serves a contact record over GATT |
 
 ## USB HID
 
-These sketches need **USB Mode = USB-OTG (TinyUSB)** and a text field focused on the host PC.
+These sketches need **USB Mode = USB-OTG (TinyUSB)**. Plug the HackKey cable or dongle into the host PC. Typing sketches need a focused text field.
 
 | Sketch | What it shows |
 |--------|----------------|
+| `05_USB_HID/HID_Plug_Ready` | Confirms the cable or dongle enumerated, with no keystrokes |
+| `05_USB_HID/HID_Arm_Then_Type` | Stays silent until BOOT is held, then types one line |
+| `05_USB_HID/HID_Serial_Bridge` | Types a Serial Monitor line on the host |
 | `05_USB_HID/HID_Type_Hello` | Types a short string |
 | `05_USB_HID/HID_Key_Press` | Sends single keys |
 | `05_USB_HID/HID_Open_Website` | Opens a URL from the sketch |
@@ -71,10 +73,6 @@ These sketches need **USB Mode = USB-OTG (TinyUSB)** and a text field focused on
 | `05_USB_HID/HID_Apps_And_Lock` | Opens an app and locks the host |
 | `05_USB_HID/HID_OS_Menu` | OS shortcut menu |
 | `05_USB_HID/HID_Desk_Remote` | Desk shortcuts |
-| `05_USB_HID/HID_Presentation_Clicker` | Next and previous slide |
-| `05_USB_HID/HID_Meeting_Notes` | Types a meeting note |
-| `05_USB_HID/HID_Email_Signature` | Types a signature block |
-| `05_USB_HID/HID_Copy_Contact` | Types a contact line |
 | `05_USB_HID/HID_Lock_And_Screenshot` | Lock and screenshot shortcuts |
 | `05_USB_HID/HID_Ducky_Scripts` | Runs a Ducky Script payload |
 
@@ -90,13 +88,6 @@ These sketches need **USB Mode = USB-OTG (TinyUSB)** and a text field focused on
 | Sketch | What it shows |
 |--------|----------------|
 | `06_RealLife/Desk_Status_Light` | Desk light from the BOOT button |
-| `06_RealLife/WiFi_Guest_Portal` | Guest Wi-Fi page |
-| `06_RealLife/Guest_Network_Card` | Prints guest network details |
-| `06_RealLife/BLE_Business_Card` | Bluetooth contact advertisement |
-| `06_RealLife/Conference_Intro` | Types a short introduction |
-| `06_RealLife/Meeting_Link` | Opens a meeting link |
-| `06_RealLife/Standup_Notes` | Types standup notes |
-| `06_RealLife/Break_Note` | Shows a break note on the host |
 
 ## System
 

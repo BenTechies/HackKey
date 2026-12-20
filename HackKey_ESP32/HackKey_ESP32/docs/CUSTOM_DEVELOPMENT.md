@@ -9,14 +9,14 @@ library/HackKey/examples/
 ├── 00_Start_Here/     Web_Feature_Map, Template_Custom_App
 ├── 01_Basics/         Wi-Fi LED, BOOT button, Status_LED_And_Button
 ├── 03_WiFi/           Scan, AP, portal, monitor, karma, capture, …
-├── 04_BLE/            Scan, advertise, GATT contact card
-├── 05_USB_HID/        Keyboard / mouse / media + OS shortcuts, desk remote, Ducky Script
+├── 04_BLE/            Scan, advertise
+├── 05_USB_HID/        Cable and dongle plug-in, arm-then-type, serial bridge, keyboard, mouse, media
 ├── 05_Storage/        SD mount, lab folder layout
-├── 06_RealLife/       Guest portal, desk light, standup/meeting notes
+├── 06_RealLife/       Desk status light
 └── 07_System/         Diagnostics, activity log, factory reset
 ```
 
-**Master index:** [`library/HackKey/EXAMPLES.md`](../library/HackKey/EXAMPLES.md) — **49 sketches** for Wi-Fi, BLE, USB HID, storage, and the status LED.
+**Master index:** [`library/HackKey/EXAMPLES.md`](../library/HackKey/EXAMPLES.md) — **40 sketches** for Wi-Fi, BLE, USB HID, storage, and the status LED.
 
 Each example `.ino` begins with a **release 1.0.0** comment block (feature, full-firmware page, board settings, how to run, libraries, ethics). See also [`library/HackKey/examples/README.md`](../library/HackKey/examples/README.md).
 

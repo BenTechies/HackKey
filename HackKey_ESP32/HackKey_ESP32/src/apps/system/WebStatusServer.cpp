@@ -42,7 +42,6 @@
 #endif
 #if APP_BLE
 #include "../ble/BleLabApp.h"
-#include "../ble/BleContactCardApp.h"
 #endif
 #include "../../core/BootState.h"
 #include "../../core/DeviceModeManager.h"
@@ -222,11 +221,6 @@ bool WebStatusServer::begin(AppContext* ctx) {
   sServer.on("/terminal", [this]() { handleLabConsoleUi(); });
   sServer.on("/files", [this]() { handleLabConsoleUi(); });
 #endif
-#if APP_PRO_PROFILE
-  sServer.on("/profile.vcf", [this]() {
-    sServer.send(200, "text/vcard", buildVcard(_ctx->config));
-  });
-#endif
 #if APP_STATUS_LED
   sServer.on("/api/apps", HTTP_POST, [this]() { handleAppsApi(); });
 #endif
@@ -331,9 +325,6 @@ bool WebStatusServer::begin(AppContext* ctx) {
   sServer.on("/api/ble/scan/last", HTTP_GET, [this]() { handleBleLastScanApi(); });
   sServer.on("/api/ble/advertise/start", HTTP_POST, [this]() { handleBleAdvertiseStartApi(); });
   sServer.on("/api/ble/advertise/stop", HTTP_POST, [this]() { handleBleAdvertiseStopApi(); });
-  sServer.on("/api/ble/contact/start", HTTP_POST, [this]() { handleBleContactStartApi(); });
-  sServer.on("/api/ble/contact/stop", HTTP_POST, [this]() { handleBleContactStopApi(); });
-  sServer.on("/api/ble/contact/refresh", HTTP_POST, [this]() { handleBleContactRefreshApi(); });
 #endif
 #if APP_USB_HID
 #if APP_WEB_UI
@@ -352,7 +343,7 @@ bool WebStatusServer::begin(AppContext* ctx) {
   sServer.on("/api/hid/arm", HTTP_POST, [this]() { handleHidArmApi(); });
 #endif
 #if APP_WIFI_PORTAL
-  sServer.on("/portal", [this]() { handleBusinessProfile(); });
+  sServer.on("/portal", [this]() { handlePortalPage(); });
   sServer.on("/generate_204", [this]() { handleCaptiveDetect(); });
   sServer.on("/hotspot-detect.html", [this]() { handleCaptiveDetect(); });
   sServer.on("/library/test/success.html", [this]() { handleCaptiveDetect(); });
@@ -994,12 +985,7 @@ void WebStatusServer::handleWifiMonitorProbesExportSdApi() {
 
 void WebStatusServer::handleBleStatusApi() {
 #if APP_BLE
-  String json = BleLab.statusToJson();
-  json.remove(json.length() - 1);
-  json += ",";
-  json += BleContactCard.statusToJson();
-  json += "}";
-  sServer.send(200, "application/json", json);
+  sServer.send(200, "application/json", BleLab.statusToJson());
 #else
   sServer.send(503, "application/json", "{\"ble_ready\":false}");
 #endif
@@ -1050,56 +1036,6 @@ void WebStatusServer::handleBleAdvertiseStopApi() {
   json += ",\"advertising\":false,\"status\":";
   json += BleLab.statusToJson();
   json += "}";
-  sServer.send(200, "application/json", json);
-#else
-  sServer.send(503, "application/json", "{\"success\":false}");
-#endif
-}
-
-void WebStatusServer::handleBleContactStartApi() {
-#if APP_BLE
-  if (!_ctx) {
-    sServer.send(503, "application/json", "{\"success\":false,\"error\":\"Not ready\"}");
-    return;
-  }
-  const BleContactCardResult result = BleContactCard.start(_ctx->config);
-  String json = "{\"success\":";
-  json += result.success ? "true" : "false";
-  json += ",\"active\":";
-  json += result.active ? "true" : "false";
-  json += ",\"error\":\"";
-  json += result.error;
-  json += "\"}";
-  sServer.send(200, "application/json", json);
-#else
-  sServer.send(503, "application/json", "{\"success\":false}");
-#endif
-}
-
-void WebStatusServer::handleBleContactStopApi() {
-#if APP_BLE
-  const BleContactCardResult result = BleContactCard.stop();
-  String json = "{\"success\":";
-  json += result.success ? "true" : "false";
-  json += ",\"active\":false}";
-  sServer.send(200, "application/json", json);
-#else
-  sServer.send(503, "application/json", "{\"success\":false}");
-#endif
-}
-
-void WebStatusServer::handleBleContactRefreshApi() {
-#if APP_BLE
-  if (!_ctx) {
-    sServer.send(503, "application/json", "{\"success\":false}");
-    return;
-  }
-  const BleContactCardResult result = BleContactCard.refresh(_ctx->config);
-  String json = "{\"success\":";
-  json += result.success ? "true" : "false";
-  json += ",\"error\":\"";
-  json += result.error;
-  json += "\"}";
   sServer.send(200, "application/json", json);
 #else
   sServer.send(503, "application/json", "{\"success\":false}");
@@ -1615,7 +1551,7 @@ bool WebStatusServer::hasLabAccess() const {
   return hasLabSession();
 }
 
-void WebStatusServer::handleBusinessProfile() {
+void WebStatusServer::handlePortalPage() {
 #if APP_WIFI_TRAINING
   if (WifiTraining.isActive()) {
     sServer.send(200, "text/html", WifiTraining.buildPortalHtml(WifiAp.getIp()));
@@ -1783,12 +1719,6 @@ void WebStatusServer::handleProfileApi() {
     sServer.send(500, "text/plain", "Could not save profile\n");
     return;
   }
-
-#if APP_BLE
-  if (BleContactCard.isActive()) {
-    BleContactCard.refresh(_ctx->config);
-  }
-#endif
 
   sServer.send(200, "text/plain", "Profile saved!\n");
 }

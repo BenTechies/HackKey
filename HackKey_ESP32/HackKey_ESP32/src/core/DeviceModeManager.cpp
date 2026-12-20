@@ -3,9 +3,6 @@
 #include "BootState.h"
 #include "Logger.h"
 #include "../platform/telemetry/StatusLed.h"
-#if APP_BLE
-#include "../apps/ble/BleContactCardApp.h"
-#endif
 
 namespace {
 
@@ -18,7 +15,7 @@ ModeEntry kModes[] = {
     {DeviceMode::Lab,
      {"lab", "Lab Mode", "Full Key Console — Wi-Fi, BLE, HID, files, and lighting", false, false, "scan"}},
     {DeviceMode::Business,
-     {"business", "Business Mode", "Guest contact page — lab tools stay behind the Key PIN",
+     {"business", "Unused", "Lab tools stay behind the gate PIN",
       true, true, "idle"}},
 };
 
@@ -45,10 +42,6 @@ DeviceMode DeviceModeManager::fromString(const char* name) {
     if (strcmp(name, entry.spec.id) == 0) {
       return entry.mode;
     }
-  }
-  if (strcmp(name, "business_card") == 0 || strcmp(name, "conference") == 0 ||
-      strcmp(name, "consultant") == 0 || strcmp(name, "demo_day") == 0 || strcmp(name, "demo") == 0) {
-    return DeviceMode::Business;
   }
   if (strcmp(name, "lab_only") == 0 || strcmp(name, "wifi_audit") == 0 || strcmp(name, "wifi") == 0) {
     return DeviceMode::Lab;
@@ -104,11 +97,6 @@ void DeviceModeManager::apply(AppContext& ctx, DeviceMode mode) {
     Status.setIdle();
   }
 
-#if APP_BLE
-  if (BleContactCard.isActive()) {
-    BleContactCard.stop();
-  }
-#endif
   (void)ctx;
 
   Log.activity("mode", "apply", "lab");

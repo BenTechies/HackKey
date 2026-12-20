@@ -25,5 +25,5 @@
 #define APP_WIFI_CAPTURE        1   // EAPOL/handshake capture + PCAP export
 #define APP_WEB_UI              1   // Key Console SPA — embedded UI; optional LittleFS /www override
 
-#define APP_BLE                 1   // BLE scan + lab advertiser + contact card
+#define APP_BLE                 1   // BLE scan + lab advertiser
 #define APP_USB_HID             1   // USB keyboard HID lab payloads

@@ -6,7 +6,7 @@ First HackKey release.
 
 - Signal Desk console (light field manual, lime rule, indigo controls) embedded in firmware
 - Wi-Fi labs: scan, AP, STA, captive portal, beacon, evil-twin simulation, training portal, probe monitor, Karma, EAPOL capture, capped deauth demo
-- BLE scan, advertise, and contact card
+- BLE scan and advertise
 - USB HID keyboard, mouse, media, and Ducky Script payloads
 - One WS2812 Wi-Fi LED on GPIO 45, BOOT button, flash storage, optional microSD files page
 - Arduino library and standalone examples

@@ -49,7 +49,7 @@ private:
   String _memoryCaptures;
   bool _savedPortalEnabled = false;
   uint8_t _templateId = 0;
-  char _networkName[32] = "Guest_WiFi";
+  char _networkName[32] = "Lab_WiFi";
   char _headline[64] = "Sign in to Wi-Fi";
   char _subtitle[128] = "Enter your details to access the internet";
   uint32_t _captureCount = 0;

@@ -1,6 +1,6 @@
 # HackKey examples
 
-49 sketches. Copy the `HackKey` library into your Arduino libraries folder, then open **File → Examples → HackKey**.
+40 sketches. Copy the `HackKey` library into your Arduino libraries folder, then open **File → Examples → HackKey**.
 
 | Sketch |
 |--------|
@@ -24,32 +24,23 @@
 | `03_WiFi/WiFi_Scanner/WiFi_Scanner.ino` |
 | `03_WiFi/WiFi_Training_Portal/WiFi_Training_Portal.ino` |
 | `04_BLE/BLE_Advertise/BLE_Advertise.ino` |
-| `04_BLE/BLE_Contact_Card_GATT/BLE_Contact_Card_GATT.ino` |
 | `04_BLE/BLE_Scanner/BLE_Scanner.ino` |
 | `05_Storage/SD_Card_Info/SD_Card_Info.ino` |
 | `05_Storage/SD_Lab_Folders/SD_Lab_Folders.ino` |
 | `05_USB_HID/HID_Apps_And_Lock/HID_Apps_And_Lock.ino` |
-| `05_USB_HID/HID_Copy_Contact/HID_Copy_Contact.ino` |
+| `05_USB_HID/HID_Arm_Then_Type/HID_Arm_Then_Type.ino` |
 | `05_USB_HID/HID_Desk_Remote/HID_Desk_Remote.ino` |
 | `05_USB_HID/HID_Ducky_Scripts/HID_Ducky_Scripts.ino` |
-| `05_USB_HID/HID_Email_Signature/HID_Email_Signature.ino` |
 | `05_USB_HID/HID_Key_Press/HID_Key_Press.ino` |
 | `05_USB_HID/HID_Lock_And_Screenshot/HID_Lock_And_Screenshot.ino` |
 | `05_USB_HID/HID_Media_Keys/HID_Media_Keys.ino` |
-| `05_USB_HID/HID_Meeting_Notes/HID_Meeting_Notes.ino` |
 | `05_USB_HID/HID_Mouse_Control/HID_Mouse_Control.ino` |
 | `05_USB_HID/HID_OS_Menu/HID_OS_Menu.ino` |
 | `05_USB_HID/HID_Open_Website/HID_Open_Website.ino` |
-| `05_USB_HID/HID_Presentation_Clicker/HID_Presentation_Clicker.ino` |
+| `05_USB_HID/HID_Plug_Ready/HID_Plug_Ready.ino` |
+| `05_USB_HID/HID_Serial_Bridge/HID_Serial_Bridge.ino` |
 | `05_USB_HID/HID_Type_Hello/HID_Type_Hello.ino` |
-| `06_RealLife/BLE_Business_Card/BLE_Business_Card.ino` |
-| `06_RealLife/Break_Note/Break_Note.ino` |
-| `06_RealLife/Conference_Intro/Conference_Intro.ino` |
 | `06_RealLife/Desk_Status_Light/Desk_Status_Light.ino` |
-| `06_RealLife/Guest_Network_Card/Guest_Network_Card.ino` |
-| `06_RealLife/Meeting_Link/Meeting_Link.ino` |
-| `06_RealLife/Standup_Notes/Standup_Notes.ino` |
-| `06_RealLife/WiFi_Guest_Portal/WiFi_Guest_Portal.ino` |
 | `07_System/Activity_Log_Demo/Activity_Log_Demo.ino` |
 | `07_System/Diagnostics_Self_Test/Diagnostics_Self_Test.ino` |
 | `07_System/Factory_Reset/Factory_Reset.ino` |

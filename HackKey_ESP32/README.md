@@ -1,6 +1,6 @@
 # HackKey ESP32-S3
 
-Firmware, Signal Desk, pinout, and 49 Arduino examples for the HackKey ESP32-S3.
+Firmware, Signal Desk, pinout, and 40 Arduino examples for the HackKey ESP32-S3.
 
 | Start | Link |
 |-------|------|

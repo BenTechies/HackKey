@@ -47,7 +47,6 @@
 #endif
 #if APP_BLE
 #include "src/apps/ble/BleLabApp.h"
-#include "src/apps/ble/BleContactCardApp.h"
 #endif
 #include "BootState.h"
 #include "src/apps/demo/KeyLightApp.h"
@@ -367,18 +366,6 @@ void CliEngine::executeLineInternal(const String& line) {
   }
   if (trimmed == "ble advertise stop") {
     printBleAdvertiseStop();
-    return;
-  }
-  if (trimmed == "ble contact start") {
-    printBleContactStart();
-    return;
-  }
-  if (trimmed == "ble contact stop") {
-    printBleContactStop();
-    return;
-  }
-  if (trimmed == "ble contact refresh") {
-    printBleContactRefresh();
     return;
   }
   if (trimmed.startsWith("ble advertise start ")) {
@@ -971,41 +958,6 @@ void CliEngine::printWifiTrainingCapturesClear() {
 #endif
 }
 
-void CliEngine::printBleContactStart() {
-#if APP_BLE
-  if (!_ctx) {
-    writeLine("Context not ready");
-    return;
-  }
-  const BleContactCardResult result = BleContactCard.start(_ctx->config);
-  writeLine(result.success ? "BLE contact card started." : result.error);
-#else
-  writeLine("BLE not enabled in app_registry.h");
-#endif
-}
-
-void CliEngine::printBleContactStop() {
-#if APP_BLE
-  const BleContactCardResult result = BleContactCard.stop();
-  writeLine(result.success ? "BLE contact card stopped." : "Stop failed.");
-#else
-  writeLine("BLE not enabled in app_registry.h");
-#endif
-}
-
-void CliEngine::printBleContactRefresh() {
-#if APP_BLE
-  if (!_ctx) {
-    writeLine("Context not ready");
-    return;
-  }
-  const BleContactCardResult result = BleContactCard.refresh(_ctx->config);
-  writeLine(result.success ? "BLE contact card refreshed." : result.error);
-#else
-  writeLine("BLE not enabled in app_registry.h");
-#endif
-}
-
 void CliEngine::printWifiMonitorStatus() {
 #if APP_WIFI_MONITOR
   writeLine("── Wi-Fi Monitor Lab ──");
@@ -1260,11 +1212,6 @@ void CliEngine::printBleStatus() {
   writeLine("── BLE Lab ──");
   write(BleLab.statusToJson().c_str());
   writeLine("");
-  write("{");
-  write(BleContactCard.statusToJson().c_str());
-  writeLine("}");
-  writeLine("");
-  writeLine(BleContactCard.isActive() ? "Contact card: ACTIVE" : "Contact card: idle");
 #else
   writeLine("BLE not enabled in app_registry.h");
 #endif
@@ -1523,7 +1470,7 @@ void CliEngine::printDiagRun() {
 }
 
 void CliEngine::printProfileShow() {
-  writeLine("HackKey has no contact profile.");
+  writeLine("HackKey has no profile page.");
 }
 
 void CliEngine::printSettingsShow() {
