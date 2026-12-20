@@ -1,0 +1,16 @@
+#######################################
+# Syntax Coloring Map for HackKey
+#######################################
+
+HackKey	KEYWORD1
+HalStatusRgb	KEYWORD1
+HalWifiLed	KEYWORD1
+HalButtons	KEYWORD1
+HalBle	KEYWORD1
+StatusRgb	KEYWORD2
+WifiLed	KEYWORD2
+Buttons	KEYWORD2
+Ble	KEYWORD2
+
+PIN_STATUS_LED	LITERAL1
+PIN_SD_CS	LITERAL1

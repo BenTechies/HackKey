@@ -1,0 +1,23 @@
+# Build and editor
+.pio/
+.vscode/
+*.bin
+*.elf
+*.map
+build/
+
+# MkDocs
+site/
+.cache/
+
+# OS
+Thumbs.db
+.DS_Store
+.tmp.driveupload/
+.tmp.drivedownload/
+
+# Secrets
+.env
+.env.*
+*.pem
+credentials.json

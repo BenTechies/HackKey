@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=1280">
+  <title>HackKey Signal Desk — Dashboard (preview)</title>
+  <link rel="stylesheet" href="../assets/css/dashboard.css">
+  <style>body { min-width: 1280px; } .page { display: block !important; }</style>
+</head>
+<body>
+<div class="app hk-shell">
+  <aside class="sidebar desktop-only">
+    <div class="brand">
+      <p class="brand-kicker">SIGNAL DESK</p>
+      <h1>HACKKEY</h1>
+      <p>Field console</p>
+    </div>
+    <nav class="nav">
+      <div class="nav-section">Overview</div>
+      <button class="nav-link active" type="button">Dashboard</button>
+      <div class="nav-section">Wireless Lab</div>
+      <button class="nav-link" type="button">Wi-Fi Lab</button>
+      <button class="nav-link" type="button">Training Portal</button>
+      <button class="nav-link" type="button">Monitor</button>
+      <div class="nav-section">Hardware</div>
+      <button class="nav-link" type="button">Wi-Fi LED</button>
+      <button class="nav-link" type="button">USB HID</button>
+      <button class="nav-link" type="button">Bluetooth LE</button>
+      <div class="nav-section">System</div>
+      <button class="nav-link" type="button">Files</button>
+      <button class="nav-link" type="button">Terminal</button>
+      <button class="nav-link" type="button">Settings</button>
+    </nav>
+    <div class="sidebar-foot">
+      <div class="sidebar-conn"><span class="status-dot status-dot-sidebar online"></span><span class="sidebar-conn-label">Online</span></div>
+      <label>Lab PIN</label>
+      <input type="password" value="1234" readonly>
+    </div>
+  </aside>
+  <div class="workspace"><main class="main">
+    <section class="page active" id="page-dashboard">
+      <div class="page-header"><h2>Status board</h2><p>Live device status from <code>/api/status</code></p></div>
+      <div class="warn-box"><strong>Authorized lab use only.</strong> Wi-Fi lab tools require explicit permission.</div>
+      <div class="grid grid-4" style="margin-bottom:20px">
+        <div class="card stat-card"><div class="value">1.0.0</div><div class="label">Firmware</div></div>
+        <div class="card stat-card"><div class="value">Full</div><div class="label">Storage</div><p class="hint stat-card-hint">SD mounted</p></div>
+        <div class="card stat-card"><div class="value">HackKey-Link</div><div class="label">AP SSID</div></div>
+        <div class="card stat-card"><div class="value">192.168.4.1</div><div class="label">Hotspot IP</div></div>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>Quick actions</h3>
+          <div class="btn-row">
+            <button class="btn btn-primary" type="button">Wi-Fi scan</button>
+            <button class="btn btn-blue" type="button">Wi-Fi LED</button>
+            <button class="btn btn-ghost" type="button">Open terminal</button>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Session</h3>
+          <p>Mode: <span class="badge badge-blue">Lab</span></p>
+          <p>LED: one WS2812 on GPIO 45</p>
+        </div>
+      </div>
+    </section>
+  </main></div>
+</div>
+</body>
+</html>
