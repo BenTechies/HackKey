@@ -15,7 +15,7 @@ Standalone sketches for **custom development** — each maps to a feature in the
 | `00_Start_Here` | Map + template for your own app |
 | `03_WiFi` | Scan, AP, portal, monitor, karma, capture |
 | `04_BLE` | Scan and advertise |
-| `05_USB_HID` | Cable and dongle plug-in, arm-then-type, serial bridge, keyboard, mouse, media, Ducky Script |
+| `05_USB_HID` | SD autotype, SD Ducky Script, keep-awake, keyboard, mouse, media |
 | `05_Storage` | microSD mount and export folders |
 | `07_System` | Diagnostics, logs, factory reset |
 

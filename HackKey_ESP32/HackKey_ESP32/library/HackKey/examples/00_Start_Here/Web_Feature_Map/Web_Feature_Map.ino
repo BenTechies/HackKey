@@ -50,9 +50,10 @@ void setup() {
   Serial.println("Scanner, Advertise");
 
   section("-- 05_USB_HID (TinyUSB) --");
-  Serial.println("Plug_Ready, Arm_Then_Type, Serial_Bridge");
+  Serial.println("SD_Autotype, SD_Run_Script, Keep_Awake");
   Serial.println("Type_Hello, Open_Website, Apps_And_Lock");
   Serial.println("Media_Keys, Mouse_Control, Key_Press");
+  Serial.println("Ducky_Scripts, Desk_Remote, OS_Menu");
 
   section("-- 05_Storage --");
   Serial.println("SD_Card_Info, SD_Lab_Folders");

@@ -36,6 +36,8 @@ On first mount, firmware creates (if `SD_AUTO_CREATE_FOLDERS` is true):
 | `ble/` | BLE lab exports (future-friendly) |
 | `payloads/` | HID scripts saved to SD |
 
+`HID_SD_Autotype` and `HID_SD_Run_Script` also create `/hid/` and write `type.txt` and `run.txt` there.
+
 **Not created for dashboard:** UI is **not** read from SD `/www/` (avoids stale web UI on card).
 
 ## User workflow

@@ -72,7 +72,7 @@ Copy [`HackKey_ESP32/HackKey_ESP32/library/HackKey`](HackKey_ESP32/HackKey_ESP32
 | `01_Basics` | Status LED and BOOT button |
 | `03_WiFi` | Access point, scan, portal, and PIN-gated labs |
 | `04_BLE` | Scan and advertise |
-| `05_USB_HID` | Cable and dongle plug-in, keyboard, mouse, media keys, Ducky Script |
+| `05_USB_HID` | SD autotype, SD script, keep-awake, keyboard, mouse, media keys |
 | `05_Storage` | SD card info and lab folders |
 | `06_RealLife` | Desk status light |
 | `07_System` | Diagnostics, activity log, factory reset |

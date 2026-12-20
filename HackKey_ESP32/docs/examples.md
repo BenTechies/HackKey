@@ -58,13 +58,13 @@ Transmit sketches are for networks and computers you own or are authorized to te
 
 ## USB HID
 
-These sketches need **USB Mode = USB-OTG (TinyUSB)**. Plug the HackKey cable or dongle into the host PC. Typing sketches need a focused text field.
+These sketches need **USB Mode = USB-OTG (TinyUSB)**. Plug the HackKey cable or dongle into the host PC. Typing sketches need a focused text field. `HID_SD_Autotype` and `HID_SD_Run_Script` read `/hid/type.txt` and `/hid/run.txt` from a FAT32 microSD card.
 
 | Sketch | What it shows |
 |--------|----------------|
-| `05_USB_HID/HID_Plug_Ready` | Confirms the cable or dongle enumerated, with no keystrokes |
-| `05_USB_HID/HID_Arm_Then_Type` | Stays silent until BOOT is held, then types one line |
-| `05_USB_HID/HID_Serial_Bridge` | Types a Serial Monitor line on the host |
+| `05_USB_HID/HID_SD_Autotype` | Types `/hid/type.txt` from the microSD card |
+| `05_USB_HID/HID_SD_Run_Script` | Runs `/hid/run.txt` as a Ducky Script |
+| `05_USB_HID/HID_Keep_Awake` | Nudges the host mouse so the PC stays awake |
 | `05_USB_HID/HID_Type_Hello` | Types a short string |
 | `05_USB_HID/HID_Key_Press` | Sends single keys |
 | `05_USB_HID/HID_Open_Website` | Opens a URL from the sketch |

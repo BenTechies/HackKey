@@ -14,7 +14,7 @@ Install by copying this folder to `Documents/Arduino/libraries/HackKey`.
 | `01_Basics` | Wi-Fi LED demos, BOOT, status colors |
 | `03_WiFi` | AP, scan, portal, beacon, Karma, capture, and related labs |
 | `04_BLE` | Scan and advertise |
-| `05_USB_HID` | Cable and dongle plug-in, keyboard, mouse, media, scripts |
+| `05_USB_HID` | SD autotype, SD script, keep-awake, keyboard, mouse, media |
 | `05_Storage` | SD info and lab folders |
 | `06_RealLife` | Desk status light |
 | `07_System` | Diagnostics, activity log, factory reset |

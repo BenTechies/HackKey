@@ -17,6 +17,8 @@ When a card is present, firmware can create:
 | `/payloads/` | HID scripts saved to the card |
 | `/config/` | Not deleted from the Files page |
 
+`HID_SD_Autotype` and `HID_SD_Run_Script` also create `/hid/` and write `type.txt` and `run.txt` there.
+
 ## Library page
 
 1. Leave the card in the slot.

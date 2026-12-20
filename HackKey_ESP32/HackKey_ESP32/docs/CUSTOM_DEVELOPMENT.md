@@ -10,7 +10,7 @@ library/HackKey/examples/
 ├── 01_Basics/         Wi-Fi LED, BOOT button, Status_LED_And_Button
 ├── 03_WiFi/           Scan, AP, portal, monitor, karma, capture, …
 ├── 04_BLE/            Scan, advertise
-├── 05_USB_HID/        Cable and dongle plug-in, arm-then-type, serial bridge, keyboard, mouse, media
+├── 05_USB_HID/        SD autotype, SD Ducky Script, keep-awake, keyboard, mouse, media
 ├── 05_Storage/        SD mount, lab folder layout
 ├── 06_RealLife/       Desk status light
 └── 07_System/         Diagnostics, activity log, factory reset
@@ -62,7 +62,7 @@ Sketches ported from **HackKey RP2350** (and advanced HID demos) include:
 |--------|------|
 | `UsbHid` | Keyboard, consumer (media), mouse |
 | `Host` | OS-aware shortcuts (lock, screenshot, open URL, notes, clipboard) |
-| `Ducky` | Run Ducky Script text (see `HID_Ducky_Scripts`) |
+| `Ducky` | Run Ducky Script text (see `HID_Ducky_Scripts` and `HID_SD_Run_Script`) |
 
 Board: **USB Mode = USB-OTG (TinyUSB)**. Simpler HID tutorials may use `USBHIDKeyboard` directly — see `HID_Type_Hello`.
 
