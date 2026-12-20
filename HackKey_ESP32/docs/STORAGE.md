@@ -1,45 +1,30 @@
-# Storage — Flash Mode vs Full Mode
+# Storage
 
-## Tiers
+HackKey keeps settings and the console in internal flash. A microSD card adds room for exports.
 
-| Tier | Label in UI | When |
-|------|-------------|------|
-| Flash only | **Flash Mode** | No microSD, or card not yet mounted (~8 s after boot) |
-| SD mounted | **Full Mode** | Valid card detected on SPI SD pins |
+| Mode | When | What you can do |
+|------|------|-----------------|
+| Flash Mode | No card mounted | Console, scans, and flash files |
+| Full Mode | FAT32 card mounted | Exports and the card side of **Library** |
 
-Core lab tools work in **both** modes.
+## Card folders
 
-## What uses flash only
+When a card is present, firmware can create:
 
-- Device config `/config/hackkey.json` (+ NVS backup)
-- **Key Console UI** — embedded in firmware (`WebUiEmbedded.*`); optional LittleFS `/www/` override via Sketch Data Upload
-- Wi-Fi lab data (may **mirror** to SD when a card is present for `/wifi/` paths)
+| Folder | Contents |
+|--------|----------|
+| `/wifi/exports/` | Scan and capture exports |
+| `/payloads/` | HID scripts saved to the card |
+| `/config/` | Not deleted from the Files page |
 
-## SD-only / SD-export features
+## Library page
 
-These require **`sd_ready`** (Full Mode):
+1. Leave the card in the slot.
+2. Open **Library**.
+3. Use **Check SD card** to mount it and read capacity.
+4. **Open** previews the first 4 KB of a text file. Binary captures stay as a download.
+5. **Delete** asks for confirmation and the gate PIN.
 
-- **Export → SD** buttons (training, probes, PCAP)
-- **Save to SD** (HID payloads, optional SD-only sniff/capture)
+Settings under `/config` and the firmware UI are not listed and cannot be deleted from this page.
 
-API error when no card: *Insert an SD card (Full Mode). Export to SD is not available without a card.*
-
-## Folders created on SD
-
-On first mount, firmware creates (if `SD_AUTO_CREATE_FOLDERS` is true):
-
-| Folder | Use |
-|--------|-----|
-| `config/` | Optional config copy |
-| `logs/` | Extended logs |
-| `wifi/` | Lab data; `wifi/exports/` for debrief files |
-| `ble/` | BLE lab exports (future-friendly) |
-| `payloads/` | HID scripts saved to SD |
-
-**Not created for dashboard:** UI is **not** read from SD `/www/` (avoids stale web UI on card).
-
-## User workflow
-
-- **No SD:** use dashboard + HTTP download where available; keep capture/sniff sessions short.
-- **With SD:** use Export → SD after labs, or open **Files** in the Key Console to read and delete those folders without pulling the card.
-- **Factory reset:** example `07_System/Factory_Reset` clears NVS, flash lab files, and the HackKey folders on the card. Profile and passwords then come from `config/user_config.h` after you reflash the full firmware.
+Insert the card before boot, or use **Check SD card** after the board has been on for a few seconds. Firmware waits before the first SD scan so Wi-Fi can settle.

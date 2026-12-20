@@ -17,4 +17,13 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install mkdocs-material
-      - run: mkdocs gh-deploy --force
+      - name: Build landing page and ESP32 guide
+        run: |
+          mkdir -p site/assets
+          cp docs/index.html site/index.html
+          cp docs/assets/hero.svg site/assets/hero.svg
+          mkdocs build -f HackKey_ESP32/mkdocs.yml -d "$GITHUB_WORKSPACE/site/esp32"
+      - uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./site

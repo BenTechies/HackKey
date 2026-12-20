@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HackKey</title>
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: "Segoe UI", Arial, sans-serif; background: #f3efe4; color: #161513; }
+    .rail { display: grid; grid-template-columns: 18px 1fr; min-height: 100vh; }
+    .rail > i { background: linear-gradient(#d6ff3f, #3a35d6 55%, #e07a14); }
+    header { padding: 36px 7vw 18px; }
+    .kicker { letter-spacing: 0.28em; color: #3a35d6; font-size: 12px; font-weight: 700; margin: 0 0 8px; }
+    h1 { margin: 0; font-size: 56px; letter-spacing: -0.05em; }
+    header p { max-width: 620px; line-height: 1.55; }
+    main { padding: 8px 7vw 48px; }
+    .boards { display: grid; grid-template-columns: 1.35fr 0.85fr; gap: 16px; }
+    article { background: #fffdf8; border-radius: 8px 28px 8px 28px; padding: 22px; box-shadow: 0 10px 0 #e4dccb; }
+    article.esp { border-left: 8px solid #3a35d6; }
+    article.rp { border-left: 8px solid #e07a14; }
+    h2 { margin: 0 0 8px; }
+    a.btn { display: inline-block; margin: 8px 8px 0 0; padding: 10px 14px; border-radius: 8px; text-decoration: none; font-weight: 700; }
+    .primary { background: #3a35d6; color: #fff; }
+    .ghost { background: #141414; color: #d6ff3f; }
+    .soon { background: #fff1df; color: #8a3d00; }
+    ul { padding-left: 18px; line-height: 1.6; }
+    footer { padding: 0 7vw 32px; color: #5c574e; }
+    @media (max-width: 800px) { .boards { grid-template-columns: 1fr; } h1 { font-size: 40px; } }
+  </style>
+</head>
+<body>
+  <div class="rail">
+    <i></i>
+    <div>
+      <header>
+        <p class="kicker">HACKKEY</p>
+        <h1>Open a board folder.</h1>
+        <p>ESP32-S3 firmware, Signal Desk, pinout, and 49 Arduino examples live in <strong>HackKey_ESP32</strong>. The <strong>HackKey_RP2350</strong> folder is reserved for the serial board.</p>
+      </header>
+      <main>
+        <div class="boards">
+          <article class="esp">
+            <h2>HackKey ESP32-S3</h2>
+            <p>Wi-Fi, Bluetooth, USB HID, one status LED, and the browser console.</p>
+            <ul>
+              <li>Status LED on GPIO 45</li>
+              <li>microSD on GPIO 10–13</li>
+              <li>Console at http://192.168.4.1/</li>
+            </ul>
+            <a class="btn primary" href="esp32/">Open the ESP32 guide</a>
+            <a class="btn ghost" href="https://github.com/BenTechies/HackKey/tree/main/HackKey_ESP32">Browse ESP32 files</a>
+          </article>
+          <article class="rp">
+            <h2>HackKey RP2350</h2>
+            <p>This folder is reserved. Firmware and examples will be added here.</p>
+            <a class="btn soon" href="https://github.com/BenTechies/HackKey/tree/main/HackKey_RP2350">Open the RP2350 folder</a>
+          </article>
+        </div>
+      </main>
+      <footer>Use lab tools only on networks and computers you own or have permission to test.</footer>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" role="img" aria-label="HackKey field desk">
+  <rect width="960" height="280" fill="#141414"/>
+  <rect x="0" y="268" width="960" height="12" fill="#d6ff3f"/>
+  <rect x="48" y="48" width="150" height="176" rx="18" fill="#1d2230" stroke="#3a35d6" stroke-width="4"/>
+  <circle cx="123" cy="118" r="28" fill="#3a35d6"/>
+  <rect x="78" y="168" width="90" height="16" rx="8" fill="#d6ff3f"/>
+  <text x="230" y="108" fill="#d6ff3f" font-family="Arial" font-size="18" letter-spacing="6">SIGNAL DESK</text>
+  <text x="230" y="162" fill="#f6f3ea" font-family="Arial" font-size="54" font-weight="700">HackKey</text>
+  <text x="230" y="204" fill="#c8c2b4" font-family="Arial" font-size="20">ESP32-S3 now · RP2350 folder reserved</text>
+</svg>
