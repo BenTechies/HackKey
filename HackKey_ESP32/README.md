@@ -28,3 +28,5 @@ Firmware, Signal Desk, pinout, and 40 Arduino examples for the HackKey ESP32-S3.
 4. Change the password and gate PIN in `HackKey_ESP32/config/user_config.h` before sharing the board.
 
 Copy `HackKey_ESP32/library/HackKey` to `Documents/Arduino/libraries/HackKey` for **File → Examples → HackKey**.
+
+The RP2350 serial board is in [`../HackKey_RP2350/`](../HackKey_RP2350/).

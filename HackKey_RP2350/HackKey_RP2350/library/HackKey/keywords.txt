@@ -1,0 +1,24 @@
+#######################################
+# Syntax Coloring Map for HackKey
+#######################################
+
+HackKey	KEYWORD1
+HalStatusRgb	KEYWORD1
+HalButtons	KEYWORD1
+HalUsbHid	KEYWORD1
+HidHost	KEYWORD1
+DuckyRunner	KEYWORD1
+HalSd	KEYWORD1
+StatusRgb	KEYWORD2
+Buttons	KEYWORD2
+UsbHid	KEYWORD2
+Host	KEYWORD2
+Ducky	KEYWORD2
+HackSd	KEYWORD2
+
+PIN_STATUS_LED	LITERAL1
+PIN_SD_CS	LITERAL1
+PIN_SD_MOSI	LITERAL1
+PIN_SD_CLK	LITERAL1
+PIN_SD_MISO	LITERAL1
+PIN_BOOT	LITERAL1

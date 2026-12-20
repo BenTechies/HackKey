@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" role="img" aria-label="HackKey RP2350 pinout">
+  <rect width="720" height="280" fill="#f6f3ec"/>
+  <rect x="250" y="36" width="220" height="208" rx="8" fill="#141414"/>
+  <text x="360" y="78" text-anchor="middle" fill="#d6ff3f" font-family="Arial" font-size="13" letter-spacing="3">HACKKEY</text>
+  <text x="360" y="108" text-anchor="middle" fill="#f4efe4" font-family="Arial" font-size="16" font-weight="700">RP2350</text>
+  <text x="360" y="132" text-anchor="middle" fill="#c8c2b4" font-family="Arial" font-size="12">Serial lab · no radio</text>
+  <text x="360" y="168" text-anchor="middle" fill="#f4efe4" font-family="Arial" font-size="12">USB · button GP9</text>
+  <text x="360" y="190" text-anchor="middle" fill="#f4efe4" font-family="Arial" font-size="12">Status LED GP25</text>
+  <text x="360" y="212" text-anchor="middle" fill="#f4efe4" font-family="Arial" font-size="12">microSD SPI 16–19</text>
+  <g font-family="Arial" font-size="13" fill="#161513">
+    <text x="24" y="70">GP16  SD MISO</text>
+    <text x="24" y="100">GP17  SD CS</text>
+    <text x="24" y="130">GP18  SD CLK</text>
+    <text x="24" y="160">GP19  SD MOSI</text>
+    <line x1="150" y1="66" x2="250" y2="90" stroke="#e07a14" stroke-width="2"/>
+    <line x1="150" y1="96" x2="250" y2="110" stroke="#e07a14" stroke-width="2"/>
+    <line x1="150" y1="126" x2="250" y2="130" stroke="#e07a14" stroke-width="2"/>
+    <line x1="150" y1="156" x2="250" y2="150" stroke="#e07a14" stroke-width="2"/>
+    <text x="520" y="90">GP25  WS2812</text>
+    <text x="520" y="130">GP9   button</text>
+    <text x="520" y="170">USB   power + HID</text>
+    <line x1="470" y1="86" x2="520" y2="86" stroke="#e07a14" stroke-width="2"/>
+    <line x1="470" y1="126" x2="520" y2="126" stroke="#e07a14" stroke-width="2"/>
+    <line x1="470" y1="166" x2="520" y2="166" stroke="#e07a14" stroke-width="2"/>
+  </g>
+</svg>
