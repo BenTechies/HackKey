@@ -10,13 +10,13 @@
       
       
       
-        <link rel="canonical" href="https://bentechies.github.io/HackKey/flash/">
+        <link rel="canonical" href="https://bentechies.github.io/HackKey/esp32/console/">
       
       
-        <link rel="prev" href="../getting-started/">
+        <link rel="prev" href="../flash/">
       
       
-        <link rel="next" href="../console/">
+        <link rel="next" href="../credentials/">
       
       
         
@@ -27,7 +27,7 @@
     
     
       
-        <title>Flash the firmware - HackKey ESP32</title>
+        <title>Open Signal Desk - HackKey ESP32</title>
       
     
     
@@ -80,7 +80,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#flash-the-firmware" class="md-skip">
+        <a href="#open-signal-desk" class="md-skip">
           Skip to content
         </a>
       
@@ -115,7 +115,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Flash the firmware
+              Open Signal Desk
             
           </span>
         </div>
@@ -378,6 +378,34 @@
                 
   
   
+  
+  
+    <li class="md-nav__item">
+      <a href="../flash/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Flash the firmware
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
     
   
   
@@ -397,7 +425,7 @@
   <span class="md-ellipsis">
     
   
-    Flash the firmware
+    Open Signal Desk
   
 
     
@@ -415,7 +443,7 @@
   <span class="md-ellipsis">
     
   
-    Flash the firmware
+    Open Signal Desk
   
 
     
@@ -441,10 +469,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#upload" class="md-nav__link">
+  <a href="#connect" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Upload
+        Connect
       
     </span>
   </a>
@@ -452,10 +480,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#what-a-good-boot-looks-like" class="md-nav__link">
+  <a href="#pages" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What a good boot looks like
+        Pages
       
     </span>
   </a>
@@ -463,10 +491,32 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#if-upload-fails" class="md-nav__link">
+  <a href="#first-boot" class="md-nav__link">
     <span class="md-ellipsis">
       
-        If upload fails
+        First boot
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#storage-on-the-bench-page" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Storage on the Bench page
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#keyboard-labs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Keyboard labs
       
     </span>
   </a>
@@ -477,34 +527,6 @@
   
 </nav>
       
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../console/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Open Signal Desk
-  
-
-    
-  </span>
-  
-  
-
-      </a>
     </li>
   
 
@@ -638,7 +660,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../storage/" class="md-nav__link">
+      <a href="../storage.md" class="md-nav__link">
         
   
   
@@ -871,10 +893,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#upload" class="md-nav__link">
+  <a href="#connect" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Upload
+        Connect
       
     </span>
   </a>
@@ -882,10 +904,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#what-a-good-boot-looks-like" class="md-nav__link">
+  <a href="#pages" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What a good boot looks like
+        Pages
       
     </span>
   </a>
@@ -893,10 +915,32 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#if-upload-fails" class="md-nav__link">
+  <a href="#first-boot" class="md-nav__link">
     <span class="md-ellipsis">
       
-        If upload fails
+        First boot
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#storage-on-the-bench-page" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Storage on the Bench page
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#keyboard-labs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Keyboard labs
       
     </span>
   </a>
@@ -923,68 +967,93 @@
   
 
 
-<h1 id="flash-the-firmware">Flash the firmware<a class="headerlink" href="#flash-the-firmware" title="Permanent link">&para;</a></h1>
-<h2 id="upload">Upload<a class="headerlink" href="#upload" title="Permanent link">&para;</a></h2>
+<h1 id="open-signal-desk">Open Signal Desk<a class="headerlink" href="#open-signal-desk" title="Permanent link">&para;</a></h1>
+<p>Signal Desk is the browser console at <strong>http://192.168.4.1/</strong>. Use <code>http</code>, not <code>https</code>.</p>
+<h2 id="connect">Connect<a class="headerlink" href="#connect" title="Permanent link">&para;</a></h2>
 <ol>
-<li>Connect HackKey with a USB-C data cable.</li>
-<li>Select the COM port in Arduino IDE.</li>
-<li>Confirm the <a href="../getting-started/">board settings</a>.</li>
-<li>Click <strong>Upload</strong>.</li>
-<li>Open <strong>Serial Monitor</strong> at <strong>115200</strong> baud.</li>
-<li>Press <strong>RESET</strong> if the log is empty.</li>
+<li>Power the board from USB.</li>
+<li>Join <strong><code>HackKey-Link</code></strong> with password <strong><code>keylab2026</code></strong>, unless you changed <code>user_config.h</code>.</li>
+<li>Open <strong>http://192.168.4.1/</strong>.</li>
+<li>If the phone shows a captive page, accept the network and open the address yourself.</li>
 </ol>
-<h2 id="what-a-good-boot-looks-like">What a good boot looks like<a class="headerlink" href="#what-a-good-boot-looks-like" title="Permanent link">&para;</a></h2>
-<p>The log prints the access point name, the password, and <code>http://192.168.4.1/</code>. Firmware starts Wi-Fi first, then brings up the status LED and the SD card after a short delay. GPIO 45 is a strapping pin, so the LED stays quiet until the access point is up.</p>
+<p>The console opens directly. Transmit labs ask for the gate PIN.</p>
+<h2 id="pages">Pages<a class="headerlink" href="#pages" title="Permanent link">&para;</a></h2>
+<p>On a computer, the sections sit in the top bar. On a phone, <strong>Bench</strong>, <strong>Air</strong>, and <strong>Keys</strong> stay on the bottom bar, and <strong>More</strong> holds the rest.</p>
 <table>
 <thead>
 <tr>
-<th>Check</th>
-<th>Pass</th>
+<th>Page</th>
+<th>Use</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Status LED</td>
-<td>Boot colors, then a steady ready color</td>
+<td><strong>Bench</strong></td>
+<td>Firmware, storage, access point, client count, uptime</td>
 </tr>
 <tr>
-<td>Wi-Fi</td>
-<td><code>HackKey-Link</code> appears in a 2.4 GHz scan</td>
+<td><strong>Air</strong></td>
+<td>Scan, join a network, captive portal, beacon and name drills</td>
 </tr>
 <tr>
-<td>Browser</td>
-<td>After joining that network, the console loads</td>
+<td><strong>Awareness</strong></td>
+<td>Practice sign-in page. Submissions stay on the board.</td>
+</tr>
+<tr>
+<td><strong>Listen</strong></td>
+<td>Beacons, probes, and PIN-gated capture tools</td>
+</tr>
+<tr>
+<td><strong>Light</strong></td>
+<td>Color, brightness, steady, pulse, or blink on GPIO 45</td>
+</tr>
+<tr>
+<td><strong>Keys</strong></td>
+<td>USB keyboard, mouse, and media keys. The cable must be in the host PC.</td>
+</tr>
+<tr>
+<td><strong>Nearby</strong></td>
+<td>Bluetooth scan and advertise</td>
+</tr>
+<tr>
+<td><strong>Library</strong></td>
+<td>Check the SD card, open, download, or delete lab files</td>
+</tr>
+<tr>
+<td><strong>Line</strong></td>
+<td>The same command set as the USB serial log</td>
+</tr>
+<tr>
+<td><strong>Prefs</strong></td>
+<td>Gate PIN, first boot, hotspot, status light, and storage</td>
 </tr>
 </tbody>
 </table>
-<h2 id="if-upload-fails">If upload fails<a class="headerlink" href="#if-upload-fails" title="Permanent link">&para;</a></h2>
+<h2 id="first-boot">First boot<a class="headerlink" href="#first-boot" title="Permanent link">&para;</a></h2>
+<p>If the board has not been set up, <strong>Prefs → First boot</strong> asks for the access point name, password, gate PIN, and captive portal. Save, then rejoin the new Wi-Fi name.</p>
+<h2 id="storage-on-the-bench-page">Storage on the Bench page<a class="headerlink" href="#storage-on-the-bench-page" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
-<th>Symptom</th>
-<th>What to try</th>
+<th>Reading</th>
+<th>Meaning</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>No COM port</td>
-<td>Another cable or port. Charge-only cables do not enumerate.</td>
+<td>Flash Mode</td>
+<td>No card. Labs still run. SD export stays off.</td>
 </tr>
 <tr>
-<td>Failed to connect</td>
-<td>Hold <strong>BOOT</strong>, tap <strong>RESET</strong>, release <strong>BOOT</strong>, upload again.</td>
-</tr>
-<tr>
-<td>Wrong partition</td>
-<td>Use Huge APP, or Custom with the sketch <code>partitions.csv</code>.</td>
-</tr>
-<tr>
-<td>Missing library</td>
-<td>Install Adafruit NeoPixel and ArduinoJson.</td>
+<td>Full Mode</td>
+<td>A FAT32 card is mounted. Exports can use the card.</td>
 </tr>
 </tbody>
 </table>
-<p>Next: <a href="../console/">Open Signal Desk</a>.</p>
+<p>The console itself is stored in firmware. It is not loaded from the SD card.</p>
+<h2 id="keyboard-labs">Keyboard labs<a class="headerlink" href="#keyboard-labs" title="Permanent link">&para;</a></h2>
+<p>HID keystrokes go to the computer on the USB cable, not to the phone on Wi-Fi. Focus a text field on that computer before you send a key.</p>
+<p>Continue with <a href="../examples/">Examples</a> or <a href="../authorized-use/">Authorized use</a>.</p>
 
 
 
@@ -1020,7 +1089,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../getting-started/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Overview">
+          <a href="../flash/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Flash the firmware">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -1030,20 +1099,20 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                Overview
+                Flash the firmware
               </div>
             </div>
           </a>
         
         
           
-          <a href="../console/" class="md-footer__link md-footer__link--next" aria-label="Next: Open Signal Desk">
+          <a href="../credentials/" class="md-footer__link md-footer__link--next" aria-label="Next: Factory defaults">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Open Signal Desk
+                Factory defaults
               </div>
             </div>
             <div class="md-footer__button md-icon">

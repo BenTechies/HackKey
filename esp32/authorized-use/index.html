@@ -10,11 +10,13 @@
       
       
       
-        <link rel="canonical" href="https://bentechies.github.io/HackKey/developers/">
+        <link rel="canonical" href="https://bentechies.github.io/HackKey/esp32/authorized-use/">
       
       
-        <link rel="prev" href="../authorized-use/">
+        <link rel="prev" href="../troubleshooting/">
       
+      
+        <link rel="next" href="../developers/">
       
       
         
@@ -25,7 +27,7 @@
     
     
       
-        <title>Developers - HackKey ESP32</title>
+        <title>Authorized use - HackKey ESP32</title>
       
     
     
@@ -78,7 +80,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#developers" class="md-skip">
+        <a href="#authorized-use" class="md-skip">
           Skip to content
         </a>
       
@@ -113,7 +115,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Developers
+              Authorized use
             
           </span>
         </div>
@@ -554,7 +556,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../storage/" class="md-nav__link">
+      <a href="../storage.md" class="md-nav__link">
         
   
   
@@ -703,34 +705,6 @@
                 
   
   
-  
-  
-    <li class="md-nav__item">
-      <a href="../authorized-use/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Authorized use
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
     
   
   
@@ -750,7 +724,7 @@
   <span class="md-ellipsis">
     
   
-    Developers
+    Authorized use
   
 
     
@@ -768,7 +742,7 @@
   <span class="md-ellipsis">
     
   
-    Developers
+    Authorized use
   
 
     
@@ -794,10 +768,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#layout" class="md-nav__link">
+  <a href="#use-the-board-when" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Layout
+        Use the board when
       
     </span>
   </a>
@@ -805,10 +779,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#console-edits" class="md-nav__link">
+  <a href="#do-not-use-the-board-to" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Console edits
+        Do not use the board to
       
     </span>
   </a>
@@ -816,10 +790,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#local-guide" class="md-nav__link">
+  <a href="#labs-that-need-extra-care" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Local guide
+        Labs that need extra care
       
     </span>
   </a>
@@ -827,10 +801,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#useful-console-routes" class="md-nav__link">
+  <a href="#before-you-share-a-board" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Useful console routes
+        Before you share a board
       
     </span>
   </a>
@@ -841,6 +815,34 @@
   
 </nav>
       
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../developers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Developers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
     </li>
   
 
@@ -880,10 +882,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#layout" class="md-nav__link">
+  <a href="#use-the-board-when" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Layout
+        Use the board when
       
     </span>
   </a>
@@ -891,10 +893,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#console-edits" class="md-nav__link">
+  <a href="#do-not-use-the-board-to" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Console edits
+        Do not use the board to
       
     </span>
   </a>
@@ -902,10 +904,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#local-guide" class="md-nav__link">
+  <a href="#labs-that-need-extra-care" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Local guide
+        Labs that need extra care
       
     </span>
   </a>
@@ -913,10 +915,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#useful-console-routes" class="md-nav__link">
+  <a href="#before-you-share-a-board" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Useful console routes
+        Before you share a board
       
     </span>
   </a>
@@ -943,66 +945,50 @@
   
 
 
-<h1 id="developers">Developers<a class="headerlink" href="#developers" title="Permanent link">&para;</a></h1>
-<h2 id="layout">Layout<a class="headerlink" href="#layout" title="Permanent link">&para;</a></h2>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>HackKey_ESP32/HackKey_ESP32.ino    firmware entry
-<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>HackKey_ESP32/config/              board pins and user defaults
-<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>HackKey_ESP32/src/                 drivers, labs, web server
-<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>HackKey_ESP32/data/www/            Signal Desk source
-<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>HackKey_ESP32/library/HackKey/     Arduino library and examples
-<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>hackkey-web-ui/www/                editable console copy
-</code></pre></div>
-<h2 id="console-edits">Console edits<a class="headerlink" href="#console-edits" title="Permanent link">&para;</a></h2>
-<ol>
-<li>Edit <code>HackKey_ESP32/data/www/</code>.</li>
-<li>Copy those files into <code>hackkey-web-ui/www/</code> if you keep both trees.</li>
-<li>From <code>HackKey_ESP32/scripts</code>, run <code>generate-embedded-ui.ps1</code>.</li>
-<li>Upload <code>HackKey_ESP32.ino</code> again.</li>
-</ol>
-<p>Do not run <code>sync-web-ui.ps1</code> after editing <code>data/www</code>. That script copies the other direction and would overwrite the firmware UI.</p>
-<h2 id="local-guide">Local guide<a class="headerlink" href="#local-guide" title="Permanent link">&para;</a></h2>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a><span class="n">pip</span> <span class="n">install</span> <span class="n">mkdocs-material</span>
-<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a><span class="n">mkdocs</span> <span class="n">serve</span>
-</code></pre></div>
-<p>The site source is <code>docs/</code>. GitHub Actions publishes it to <code>https://bentechies.github.io/HackKey/</code> after Pages is enabled for the repository.</p>
-<h2 id="useful-console-routes">Useful console routes<a class="headerlink" href="#useful-console-routes" title="Permanent link">&para;</a></h2>
+<h1 id="authorized-use">Authorized use<a class="headerlink" href="#authorized-use" title="Permanent link">&para;</a></h1>
+<p>HackKey is a lab board for education. Some tools transmit on Wi-Fi or type on a USB host.</p>
+<h2 id="use-the-board-when">Use the board when<a class="headerlink" href="#use-the-board-when" title="Permanent link">&para;</a></h2>
+<ul>
+<li>You own the networks, radios, and computers involved, or</li>
+<li>You have written permission from the owner, or</li>
+<li>You are in a classroom lab with stated rules and consent.</li>
+</ul>
+<h2 id="do-not-use-the-board-to">Do not use the board to<a class="headerlink" href="#do-not-use-the-board-to" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Join or probe networks you are not allowed to test</li>
+<li>Disrupt a production Wi-Fi network</li>
+<li>Collect sign-in details outside a disclosed training exercise</li>
+<li>Send HID keystrokes to a computer without the operator's knowledge</li>
+</ul>
+<h2 id="labs-that-need-extra-care">Labs that need extra care<a class="headerlink" href="#labs-that-need-extra-care" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
-<th>Method</th>
-<th>Path</th>
-<th>Purpose</th>
+<th>Lab</th>
+<th>Care</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>GET</td>
-<td><code>/api/status</code></td>
-<td>Firmware, storage, access point</td>
+<td>Listen, deauth demo</td>
+<td>Own access point only. Firmware caps the demo.</td>
 </tr>
 <tr>
-<td>POST</td>
-<td><code>/api/setup</code></td>
-<td>First-boot access point and PIN</td>
+<td>Karma, name rehearsal, awareness page</td>
+<td>Training only. Tell participants what the exercise is.</td>
 </tr>
 <tr>
-<td>POST</td>
-<td><code>/api/lab/unlock</code></td>
-<td>Gate PIN for a transmit lab</td>
-</tr>
-<tr>
-<td>POST</td>
-<td><code>/api/cli</code></td>
-<td>Command line</td>
-</tr>
-<tr>
-<td>GET</td>
-<td><code>/api/log/serial</code></td>
-<td>Serial log</td>
+<td>USB keys</td>
+<td>Your computer only, with people who know the demo is running.</td>
 </tr>
 </tbody>
 </table>
-<p>The console is served on the board access point. It is not exposed to the internet by default.</p>
+<h2 id="before-you-share-a-board">Before you share a board<a class="headerlink" href="#before-you-share-a-board" title="Permanent link">&para;</a></h2>
+<ol>
+<li>Change <code>AP_PASSWORD</code> and <code>LAB_MODE_PIN</code>.</li>
+<li>Keep the awareness page clearly labeled as a training page.</li>
+<li>Hand over this note with the hardware.</li>
+</ol>
 
 
 
@@ -1038,7 +1024,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../authorized-use/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Authorized use">
+          <a href="../troubleshooting/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Troubleshooting">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -1048,11 +1034,27 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                Authorized use
+                Troubleshooting
               </div>
             </div>
           </a>
         
+        
+          
+          <a href="../developers/" class="md-footer__link md-footer__link--next" aria-label="Next: Developers">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Developers
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
         
       </nav>
     

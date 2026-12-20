@@ -10,13 +10,13 @@
       
       
       
-        <link rel="canonical" href="https://bentechies.github.io/HackKey/examples/">
+        <link rel="canonical" href="https://bentechies.github.io/HackKey/esp32/getting-started/">
       
       
-        <link rel="prev" href="../storage/">
+        <link rel="prev" href="..">
       
       
-        <link rel="next" href="../troubleshooting/">
+        <link rel="next" href="../flash/">
       
       
         
@@ -27,7 +27,7 @@
     
     
       
-        <title>Examples - HackKey ESP32</title>
+        <title>Overview - HackKey ESP32</title>
       
     
     
@@ -80,7 +80,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#arduino-examples" class="md-skip">
+        <a href="#getting-started" class="md-skip">
           Skip to content
         </a>
       
@@ -115,7 +115,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Examples
+              Overview
             
           </span>
         </div>
@@ -286,8 +286,10 @@
       
   
   
+    
   
   
+  
     
     
       
@@ -308,11 +310,11 @@
       
     
     
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
         
           
           <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
@@ -333,7 +335,7 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
           <label class="md-nav__title" for="__nav_2">
             <span class="md-nav__icon md-icon"></span>
             
@@ -348,10 +350,37 @@
                 
   
   
+    
   
   
-    <li class="md-nav__item">
-      <a href="../getting-started/" class="md-nav__link">
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
         
   
   
@@ -367,6 +396,70 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#install-the-toolchain" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Install the toolchain
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#open-the-firmware" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Open the firmware
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#board-settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Board settings
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#personalize-before-the-first-demo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Personalize before the first demo
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
     </li>
   
 
@@ -556,7 +649,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../storage/" class="md-nav__link">
+      <a href="../storage.md" class="md-nav__link">
         
   
   
@@ -588,37 +681,10 @@
       
   
   
-    
   
   
-  
-    <li class="md-nav__item md-nav__item--active">
-      
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-      
-      
-        
-      
-      
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Examples
-  
-
-    
-  </span>
-  
-  
-
-          <span class="md-nav__icon md-icon"></span>
-        </label>
-      
-      <a href="./" class="md-nav__link md-nav__link--active">
+    <li class="md-nav__item">
+      <a href="../examples/" class="md-nav__link">
         
   
   
@@ -634,125 +700,6 @@
   
 
       </a>
-      
-        
-
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
-  
-  
-  
-    
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      Table of contents
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#install-and-run" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Install and run
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#start-here" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Start here
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#basics" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Basics
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#wi-fi" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Wi-Fi
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#bluetooth" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Bluetooth
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#usb-hid" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        USB HID
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#storage" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Storage
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#field-sketches" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Field sketches
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#system" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        System
-      
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
-</nav>
-      
     </li>
   
 
@@ -935,10 +882,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#install-and-run" class="md-nav__link">
+  <a href="#install-the-toolchain" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Install and run
+        Install the toolchain
       
     </span>
   </a>
@@ -946,10 +893,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#start-here" class="md-nav__link">
+  <a href="#open-the-firmware" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Start here
+        Open the firmware
       
     </span>
   </a>
@@ -957,10 +904,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#basics" class="md-nav__link">
+  <a href="#board-settings" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Basics
+        Board settings
       
     </span>
   </a>
@@ -968,65 +915,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#wi-fi" class="md-nav__link">
+  <a href="#personalize-before-the-first-demo" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Wi-Fi
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#bluetooth" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Bluetooth
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#usb-hid" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        USB HID
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#storage" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Storage
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#field-sketches" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Field sketches
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#system" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        System
+        Personalize before the first demo
       
     </span>
   </a>
@@ -1053,305 +945,123 @@
   
 
 
-<h1 id="arduino-examples">Arduino examples<a class="headerlink" href="#arduino-examples" title="Permanent link">&para;</a></h1>
-<p>The library ships <strong>49</strong> sketches. Each sketch is a complete program. Upload one at a time.</p>
-<h2 id="install-and-run">Install and run<a class="headerlink" href="#install-and-run" title="Permanent link">&para;</a></h2>
+<h1 id="getting-started">Getting started<a class="headerlink" href="#getting-started" title="Permanent link">&para;</a></h1>
+<p>You need a data-capable USB-C cable, Arduino IDE 2.x, and the HackKey ESP32-S3 board.</p>
+<h2 id="install-the-toolchain">Install the toolchain<a class="headerlink" href="#install-the-toolchain" title="Permanent link">&para;</a></h2>
 <ol>
-<li>Copy <code>HackKey_ESP32/library/HackKey</code> to <code>Documents/Arduino/libraries/HackKey</code>.</li>
-<li>Restart Arduino IDE.</li>
-<li>Open <strong>File → Examples → HackKey</strong>.</li>
-<li>Edit the <code>EDIT ME</code> block at the top of the sketch.</li>
-<li>Use the same <a href="../getting-started/">board settings</a> as the full firmware.</li>
-<li>Open Serial Monitor at <strong>115200</strong>.</li>
+<li>Install <a href="https://www.arduino.cc/en/software">Arduino IDE 2.x</a>.</li>
+<li>
+<p>Open <strong>File → Preferences</strong> and add this Boards Manager URL:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>https://espressif.github.io/arduino-esp32/package_esp32_index.json
+</code></pre></div>
+</li>
+<li>
+<p>Open <strong>Tools → Board → Boards Manager</strong>, search for <strong>esp32</strong>, and install <strong>esp32 by Espressif Systems</strong>.</p>
+</li>
+<li>
+<p>Open <strong>Tools → Manage Libraries</strong> and install:</p>
+<table>
+<thead>
+<tr>
+<th>Library</th>
+<th>Used for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Adafruit NeoPixel</td>
+<td>Status LED on GPIO 45</td>
+</tr>
+<tr>
+<td>ArduinoJson</td>
+<td>Saved settings in flash</td>
+</tr>
+</tbody>
+</table>
+</li>
 </ol>
-<p>Start with <strong>00_Start_Here → Web_Feature_Map</strong>. It prints which sketch matches each console page.</p>
-<p>Transmit sketches are for networks and computers you own or are authorized to test. See <a href="../authorized-use/">Authorized use</a>.</p>
-<h2 id="start-here">Start here<a class="headerlink" href="#start-here" title="Permanent link">&para;</a></h2>
+<h2 id="open-the-firmware">Open the firmware<a class="headerlink" href="#open-the-firmware" title="Permanent link">&para;</a></h2>
+<p>Clone <a href="https://github.com/BenTechies/HackKey">github.com/BenTechies/HackKey</a>, then open:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>HackKey_ESP32/HackKey_ESP32/HackKey_ESP32.ino
+</code></pre></div>
+<p>The sketch folder name must stay <code>HackKey_ESP32</code>, matching the <code>.ino</code> file.</p>
+<h2 id="board-settings">Board settings<a class="headerlink" href="#board-settings" title="Permanent link">&para;</a></h2>
 <table>
 <thead>
 <tr>
-<th>Sketch</th>
-<th>What it shows</th>
+<th>Setting</th>
+<th>Value</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>00_Start_Here/Web_Feature_Map</code></td>
-<td>Maps console pages to example sketches</td>
+<td>Board</td>
+<td>ESP32S3 Dev Module</td>
 </tr>
 <tr>
-<td><code>00_Start_Here/Template_Custom_App</code></td>
-<td>Blank sketch with the HackKey pin map</td>
+<td>USB CDC On Boot</td>
+<td>Enabled</td>
+</tr>
+<tr>
+<td>USB Mode</td>
+<td>USB-OTG (TinyUSB)</td>
+</tr>
+<tr>
+<td>CPU Frequency</td>
+<td>240 MHz</td>
+</tr>
+<tr>
+<td>Flash Mode</td>
+<td>QIO 80 MHz</td>
+</tr>
+<tr>
+<td>Flash Size</td>
+<td>4MB (32Mb)</td>
+</tr>
+<tr>
+<td>Partition Scheme</td>
+<td>Huge APP (3MB No OTA / 1MB SPIFFS)</td>
+</tr>
+<tr>
+<td>PSRAM</td>
+<td>Disabled</td>
+</tr>
+<tr>
+<td>Upload Speed</td>
+<td>921600</td>
 </tr>
 </tbody>
 </table>
-<h2 id="basics">Basics<a class="headerlink" href="#basics" title="Permanent link">&para;</a></h2>
+<p>USB-OTG is required for the keyboard, mouse, and media labs. The sketch folder also contains <code>partitions.csv</code> if you prefer <strong>Custom partition table</strong>.</p>
+<h2 id="personalize-before-the-first-demo">Personalize before the first demo<a class="headerlink" href="#personalize-before-the-first-demo" title="Permanent link">&para;</a></h2>
+<p>Edit <code>HackKey_ESP32/HackKey_ESP32/config/user_config.h</code>:</p>
 <table>
 <thead>
 <tr>
-<th>Sketch</th>
-<th>What it shows</th>
+<th>Define</th>
+<th>Purpose</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><code>01_Basics/Hello_Status_LED</code></td>
-<td>Lights the GPIO 45 LED</td>
+<td><code>AP_SSID</code></td>
+<td>Access point name. Factory value <code>HackKey-Link</code>.</td>
 </tr>
 <tr>
-<td><code>01_Basics/Status_LED_Demos</code></td>
-<td>Steady, pulse, and blink patterns</td>
+<td><code>AP_PASSWORD</code></td>
+<td>At least 8 characters. Factory value <code>keylab2026</code>.</td>
 </tr>
 <tr>
-<td><code>01_Basics/Status_LED_Control</code></td>
-<td>Sets a color from Serial</td>
+<td><code>LAB_MODE_PIN</code></td>
+<td>Confirms transmit labs. Factory value <code>1234</code>.</td>
 </tr>
 <tr>
-<td><code>01_Basics/Status_LED_And_Button</code></td>
-<td>BOOT button changes the LED</td>
-</tr>
-<tr>
-<td><code>01_Basics/WiFi_Status_LED</code></td>
-<td>LED follows Wi-Fi state</td>
-</tr>
-<tr>
-<td><code>01_Basics/BOOT_Button</code></td>
-<td>Reads short, long, and double presses</td>
+<td><code>DEFAULT_LED_BRIGHTNESS</code></td>
+<td>10–100</td>
 </tr>
 </tbody>
 </table>
-<h2 id="wi-fi">Wi-Fi<a class="headerlink" href="#wi-fi" title="Permanent link">&para;</a></h2>
-<table>
-<thead>
-<tr>
-<th>Sketch</th>
-<th>What it shows</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>03_WiFi/WiFi_Access_Point</code></td>
-<td>Starts the HackKey access point</td>
-</tr>
-<tr>
-<td><code>03_WiFi/WiFi_Scanner</code></td>
-<td>Lists nearby 2.4 GHz networks</td>
-</tr>
-<tr>
-<td><code>03_WiFi/WiFi_Connect_STA</code></td>
-<td>Joins a network you name in the sketch</td>
-</tr>
-<tr>
-<td><code>03_WiFi/WiFi_Captive_Portal</code></td>
-<td>Serves a local captive page</td>
-</tr>
-<tr>
-<td><code>03_WiFi/WiFi_Beacon_Lab</code></td>
-<td>Beacon drill on a lab SSID</td>
-</tr>
-<tr>
-<td><code>03_WiFi/WiFi_Training_Portal</code></td>
-<td>Awareness sign-in page</td>
-</tr>
-<tr>
-<td><code>03_WiFi/WiFi_Probe_Sniff</code></td>
-<td>Logs probe requests</td>
-</tr>
-<tr>
-<td><code>03_WiFi/WiFi_Karma_Lab</code></td>
-<td>Probe-response lab, PIN gated</td>
-</tr>
-<tr>
-<td><code>03_WiFi/WiFi_EvilTwin_Sim</code></td>
-<td>Name rehearsal lab, PIN gated</td>
-</tr>
-<tr>
-<td><code>03_WiFi/WiFi_EAPOL_Capture</code></td>
-<td>Handshake capture on an owned network</td>
-</tr>
-<tr>
-<td><code>03_WiFi/WiFi_Deauth_Demo</code></td>
-<td>Short capped deauth demo on an owned AP</td>
-</tr>
-</tbody>
-</table>
-<h2 id="bluetooth">Bluetooth<a class="headerlink" href="#bluetooth" title="Permanent link">&para;</a></h2>
-<table>
-<thead>
-<tr>
-<th>Sketch</th>
-<th>What it shows</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>04_BLE/BLE_Scanner</code></td>
-<td>Lists nearby Bluetooth advertisements</td>
-</tr>
-<tr>
-<td><code>04_BLE/BLE_Advertise</code></td>
-<td>Advertises the HackKey name</td>
-</tr>
-<tr>
-<td><code>04_BLE/BLE_Contact_Card_GATT</code></td>
-<td>Serves a contact record over GATT</td>
-</tr>
-</tbody>
-</table>
-<h2 id="usb-hid">USB HID<a class="headerlink" href="#usb-hid" title="Permanent link">&para;</a></h2>
-<p>These sketches need <strong>USB Mode = USB-OTG (TinyUSB)</strong> and a text field focused on the host PC.</p>
-<table>
-<thead>
-<tr>
-<th>Sketch</th>
-<th>What it shows</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>05_USB_HID/HID_Type_Hello</code></td>
-<td>Types a short string</td>
-</tr>
-<tr>
-<td><code>05_USB_HID/HID_Key_Press</code></td>
-<td>Sends single keys</td>
-</tr>
-<tr>
-<td><code>05_USB_HID/HID_Open_Website</code></td>
-<td>Opens a URL from the sketch</td>
-</tr>
-<tr>
-<td><code>05_USB_HID/HID_Media_Keys</code></td>
-<td>Play, pause, and volume</td>
-</tr>
-<tr>
-<td><code>05_USB_HID/HID_Mouse_Control</code></td>
-<td>Moves and clicks the mouse</td>
-</tr>
-<tr>
-<td><code>05_USB_HID/HID_Apps_And_Lock</code></td>
-<td>Opens an app and locks the host</td>
-</tr>
-<tr>
-<td><code>05_USB_HID/HID_OS_Menu</code></td>
-<td>OS shortcut menu</td>
-</tr>
-<tr>
-<td><code>05_USB_HID/HID_Desk_Remote</code></td>
-<td>Desk shortcuts</td>
-</tr>
-<tr>
-<td><code>05_USB_HID/HID_Presentation_Clicker</code></td>
-<td>Next and previous slide</td>
-</tr>
-<tr>
-<td><code>05_USB_HID/HID_Meeting_Notes</code></td>
-<td>Types a meeting note</td>
-</tr>
-<tr>
-<td><code>05_USB_HID/HID_Email_Signature</code></td>
-<td>Types a signature block</td>
-</tr>
-<tr>
-<td><code>05_USB_HID/HID_Copy_Contact</code></td>
-<td>Types a contact line</td>
-</tr>
-<tr>
-<td><code>05_USB_HID/HID_Lock_And_Screenshot</code></td>
-<td>Lock and screenshot shortcuts</td>
-</tr>
-<tr>
-<td><code>05_USB_HID/HID_Ducky_Scripts</code></td>
-<td>Runs a Ducky Script payload</td>
-</tr>
-</tbody>
-</table>
-<h2 id="storage">Storage<a class="headerlink" href="#storage" title="Permanent link">&para;</a></h2>
-<table>
-<thead>
-<tr>
-<th>Sketch</th>
-<th>What it shows</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>05_Storage/SD_Card_Info</code></td>
-<td>Mounts the card and prints capacity</td>
-</tr>
-<tr>
-<td><code>05_Storage/SD_Lab_Folders</code></td>
-<td>Creates the lab folders on the card</td>
-</tr>
-</tbody>
-</table>
-<h2 id="field-sketches">Field sketches<a class="headerlink" href="#field-sketches" title="Permanent link">&para;</a></h2>
-<table>
-<thead>
-<tr>
-<th>Sketch</th>
-<th>What it shows</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>06_RealLife/Desk_Status_Light</code></td>
-<td>Desk light from the BOOT button</td>
-</tr>
-<tr>
-<td><code>06_RealLife/WiFi_Guest_Portal</code></td>
-<td>Guest Wi-Fi page</td>
-</tr>
-<tr>
-<td><code>06_RealLife/Guest_Network_Card</code></td>
-<td>Prints guest network details</td>
-</tr>
-<tr>
-<td><code>06_RealLife/BLE_Business_Card</code></td>
-<td>Bluetooth contact advertisement</td>
-</tr>
-<tr>
-<td><code>06_RealLife/Conference_Intro</code></td>
-<td>Types a short introduction</td>
-</tr>
-<tr>
-<td><code>06_RealLife/Meeting_Link</code></td>
-<td>Opens a meeting link</td>
-</tr>
-<tr>
-<td><code>06_RealLife/Standup_Notes</code></td>
-<td>Types standup notes</td>
-</tr>
-<tr>
-<td><code>06_RealLife/Break_Note</code></td>
-<td>Shows a break note on the host</td>
-</tr>
-</tbody>
-</table>
-<h2 id="system">System<a class="headerlink" href="#system" title="Permanent link">&para;</a></h2>
-<table>
-<thead>
-<tr>
-<th>Sketch</th>
-<th>What it shows</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>07_System/Diagnostics_Self_Test</code></td>
-<td>Checks LED, button, and storage</td>
-</tr>
-<tr>
-<td><code>07_System/Activity_Log_Demo</code></td>
-<td>Writes and reads the activity log</td>
-</tr>
-<tr>
-<td><code>07_System/Factory_Reset</code></td>
-<td>Clears saved settings after confirmation</td>
-</tr>
-</tbody>
-</table>
-<p>The same catalog is in <code>HackKey_ESP32/library/HackKey/EXAMPLES.md</code>.</p>
+<p>Save the file, then continue to <a href="../flash/">Flash the firmware</a>.</p>
 
 
 
@@ -1387,7 +1097,7 @@
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../storage/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Storage">
+          <a href=".." class="md-footer__link md-footer__link--prev" aria-label="Previous: Home">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -1397,20 +1107,20 @@
                 Previous
               </span>
               <div class="md-ellipsis">
-                Storage
+                Home
               </div>
             </div>
           </a>
         
         
           
-          <a href="../troubleshooting/" class="md-footer__link md-footer__link--next" aria-label="Next: Troubleshooting">
+          <a href="../flash/" class="md-footer__link md-footer__link--next" aria-label="Next: Flash the firmware">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Troubleshooting
+                Flash the firmware
               </div>
             </div>
             <div class="md-footer__button md-icon">

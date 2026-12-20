@@ -10,31 +10,29 @@
       
       
       
-        <link rel="canonical" href="https://bentechies.github.io/HackKey/troubleshooting/">
+        <link rel="canonical" href="https://bentechies.github.io/HackKey/esp32/">
       
       
-        <link rel="prev" href="../examples/">
       
-      
-        <link rel="next" href="../authorized-use/">
+        <link rel="next" href="getting-started/">
       
       
         
       
       
-      <link rel="icon" href="../assets/logo.svg">
+      <link rel="icon" href="assets/logo.svg">
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
-        <title>Troubleshooting - HackKey ESP32</title>
+        <title>HackKey ESP32</title>
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      <link rel="stylesheet" href="assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+        <link rel="stylesheet" href="assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -53,9 +51,9 @@
       
     
     
-      <link rel="stylesheet" href="../stylesheets/extra.css">
+      <link rel="stylesheet" href="stylesheets/extra.css">
     
-    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -80,7 +78,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#troubleshooting" class="md-skip">
+        <a href="#hackkey-esp32-s3" class="md-skip">
           Skip to content
         </a>
       
@@ -96,9 +94,9 @@
 
 <header class="md-header md-header--shadow" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Header">
-    <a href=".." title="HackKey ESP32" class="md-header__button md-logo" aria-label="HackKey ESP32" data-md-component="logo">
+    <a href="." title="HackKey ESP32" class="md-header__button md-logo" aria-label="HackKey ESP32" data-md-component="logo">
       
-  <img src="../assets/logo.svg" alt="logo">
+  <img src="assets/logo.svg" alt="logo">
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
@@ -115,7 +113,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Troubleshooting
+              Home
             
           </span>
         </div>
@@ -233,9 +231,9 @@
 
 <nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href=".." title="HackKey ESP32" class="md-nav__button md-logo" aria-label="HackKey ESP32" data-md-component="logo">
+    <a href="." title="HackKey ESP32" class="md-nav__button md-logo" aria-label="HackKey ESP32" data-md-component="logo">
       
-  <img src="../assets/logo.svg" alt="logo">
+  <img src="assets/logo.svg" alt="logo">
 
     </a>
     HackKey ESP32
@@ -259,10 +257,37 @@
       
   
   
+    
   
   
-    <li class="md-nav__item">
-      <a href=".." class="md-nav__link">
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="." class="md-nav__link md-nav__link--active">
         
   
   
@@ -278,6 +303,70 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#first-connection" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        First connection
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-this-package-contains" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What this package contains
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#board-at-a-glance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Board at a glance
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#guide-path" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Guide path
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
     </li>
   
 
@@ -351,7 +440,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../getting-started/" class="md-nav__link">
+      <a href="getting-started/" class="md-nav__link">
         
   
   
@@ -379,7 +468,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../flash/" class="md-nav__link">
+      <a href="flash/" class="md-nav__link">
         
   
   
@@ -407,7 +496,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../console/" class="md-nav__link">
+      <a href="console/" class="md-nav__link">
         
   
   
@@ -435,7 +524,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../credentials/" class="md-nav__link">
+      <a href="credentials/" class="md-nav__link">
         
   
   
@@ -528,7 +617,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../hardware/pinout/" class="md-nav__link">
+      <a href="hardware/pinout/" class="md-nav__link">
         
   
   
@@ -556,7 +645,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../storage/" class="md-nav__link">
+      <a href="storage.md" class="md-nav__link">
         
   
   
@@ -591,7 +680,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../examples/" class="md-nav__link">
+      <a href="examples/" class="md-nav__link">
         
   
   
@@ -615,10 +704,8 @@
       
   
   
-    
   
   
-  
     
     
       
@@ -637,11 +724,11 @@
       
     
     
-    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
         
           
           <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
@@ -662,7 +749,7 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_5">
             <span class="md-nav__icon md-icon"></span>
             
@@ -677,37 +764,10 @@
                 
   
   
-    
   
   
-  
-    <li class="md-nav__item md-nav__item--active">
-      
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-      
-      
-        
-      
-      
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Troubleshooting
-  
-
-    
-  </span>
-  
-  
-
-          <span class="md-nav__icon md-icon"></span>
-        </label>
-      
-      <a href="./" class="md-nav__link md-nav__link--active">
+    <li class="md-nav__item">
+      <a href="troubleshooting/" class="md-nav__link">
         
   
   
@@ -723,92 +783,6 @@
   
 
       </a>
-      
-        
-
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
-  
-  
-  
-    
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      Table of contents
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#the-access-point-does-not-appear" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        The access point does not appear
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#the-console-does-not-load" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        The console does not load
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#serial-is-quiet" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Serial is quiet
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#sd-card-is-missing" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        SD card is missing
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#led-colors-look-wrong" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        LED colors look wrong
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#upload-fails" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Upload fails
-      
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
-</nav>
-      
     </li>
   
 
@@ -821,7 +795,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../authorized-use/" class="md-nav__link">
+      <a href="authorized-use/" class="md-nav__link">
         
   
   
@@ -849,7 +823,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../developers/" class="md-nav__link">
+      <a href="developers/" class="md-nav__link">
         
   
   
@@ -904,10 +878,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#the-access-point-does-not-appear" class="md-nav__link">
+  <a href="#first-connection" class="md-nav__link">
     <span class="md-ellipsis">
       
-        The access point does not appear
+        First connection
       
     </span>
   </a>
@@ -915,10 +889,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#the-console-does-not-load" class="md-nav__link">
+  <a href="#what-this-package-contains" class="md-nav__link">
     <span class="md-ellipsis">
       
-        The console does not load
+        What this package contains
       
     </span>
   </a>
@@ -926,10 +900,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#serial-is-quiet" class="md-nav__link">
+  <a href="#board-at-a-glance" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Serial is quiet
+        Board at a glance
       
     </span>
   </a>
@@ -937,32 +911,10 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#sd-card-is-missing" class="md-nav__link">
+  <a href="#guide-path" class="md-nav__link">
     <span class="md-ellipsis">
       
-        SD card is missing
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#led-colors-look-wrong" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        LED colors look wrong
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#upload-fails" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Upload fails
+        Guide path
       
     </span>
   </a>
@@ -989,32 +941,123 @@
   
 
 
-<h1 id="troubleshooting">Troubleshooting<a class="headerlink" href="#troubleshooting" title="Permanent link">&para;</a></h1>
-<h2 id="the-access-point-does-not-appear">The access point does not appear<a class="headerlink" href="#the-access-point-does-not-appear" title="Permanent link">&para;</a></h2>
+<div class="hk-hero">
+<p class="hk-kicker">SIGNAL DESK</p>
+<h1 id="hackkey-esp32-s3">HackKey ESP32-S3<a class="headerlink" href="#hackkey-esp32-s3" title="Permanent link">&para;</a></h1>
+<p>Firmware, pinout, and a field guide for the HackKey board. Join the access point, open the browser console, and run the Arduino examples.</p>
+</div>
+<p><strong>Firmware 1.0.0</strong> · ESP32-S3FH4R2 · one status LED on GPIO 45 · microSD on SPI</p>
+<p><a class="md-button md-button--primary" href="flash/">Flash the firmware</a>
+<a class="md-button" href="hardware/pinout/">Pinout</a>
+<a class="md-button" href="examples/">Examples</a></p>
+<h2 id="first-connection">First connection<a class="headerlink" href="#first-connection" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Factory value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wi-Fi name</td>
+<td><code>HackKey-Link</code></td>
+</tr>
+<tr>
+<td>Wi-Fi password</td>
+<td><code>keylab2026</code></td>
+</tr>
+<tr>
+<td>Console</td>
+<td><a href="http://192.168.4.1/">http://192.168.4.1/</a></td>
+</tr>
+<tr>
+<td>Gate PIN</td>
+<td><code>1234</code></td>
+</tr>
+<tr>
+<td>Serial</td>
+<td>115200 baud</td>
+</tr>
+</tbody>
+</table>
+<p>Change the password and PIN in <code>HackKey_ESP32/HackKey_ESP32/config/user_config.h</code> before you share a board. See <a href="credentials/">Factory defaults</a>.</p>
+<h2 id="what-this-package-contains">What this package contains<a class="headerlink" href="#what-this-package-contains" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Folder</th>
+<th>Contents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>HackKey_ESP32/HackKey_ESP32/</code></td>
+<td>Full firmware sketch, drivers, embedded Signal Desk</td>
+</tr>
+<tr>
+<td><code>HackKey_ESP32/HackKey_ESP32/library/HackKey/</code></td>
+<td>Arduino library and 49 example sketches</td>
+</tr>
+<tr>
+<td><code>HackKey_ESP32/hackkey-web-ui/</code></td>
+<td>Editable copy of the browser console</td>
+</tr>
+<tr>
+<td><code>HackKey_ESP32/docs/</code></td>
+<td>This guide</td>
+</tr>
+</tbody>
+</table>
+<h2 id="board-at-a-glance">Board at a glance<a class="headerlink" href="#board-at-a-glance" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Function</th>
+<th>Pin</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Status LED data (WS2812)</td>
+<td>GPIO 45</td>
+</tr>
+<tr>
+<td>microSD chip select</td>
+<td>GPIO 10</td>
+</tr>
+<tr>
+<td>microSD MOSI</td>
+<td>GPIO 11</td>
+</tr>
+<tr>
+<td>microSD clock</td>
+<td>GPIO 12</td>
+</tr>
+<tr>
+<td>microSD MISO</td>
+<td>GPIO 13</td>
+</tr>
+<tr>
+<td>BOOT button</td>
+<td>GPIO 0</td>
+</tr>
+<tr>
+<td>Power, flash, USB HID</td>
+<td>USB-C</td>
+</tr>
+</tbody>
+</table>
+<p>Full wiring notes: <a href="hardware/pinout/">Pinout</a>.</p>
+<h2 id="guide-path">Guide path<a class="headerlink" href="#guide-path" title="Permanent link">&para;</a></h2>
 <ol>
-<li>Confirm the phone or laptop is scanning <strong>2.4 GHz</strong>. ESP32 cannot create a 5 GHz network.</li>
-<li>Open Serial Monitor at 115200 and look for <code>HackKey-Link</code> and <code>[wifi-diag]</code>.</li>
-<li>GPIO 45 is a strapping pin. Firmware leaves the LED off until Wi-Fi has started. If the log says Wi-Fi dropped after the LED started, reflash the current firmware.</li>
-<li>Move the board away from USB 3 hubs if the scan is unstable.</li>
+<li><a href="getting-started/">Getting started</a> — tools and board settings</li>
+<li><a href="flash/">Flash the firmware</a> — upload and confirm the boot log</li>
+<li><a href="console/">Open Signal Desk</a> — pages on the phone and the computer</li>
+<li><a href="examples/">Examples</a> — 49 sketches, one feature at a time</li>
+<li><a href="authorized-use/">Authorized use</a> — lab rules before any transmit test</li>
 </ol>
-<h2 id="the-console-does-not-load">The console does not load<a class="headerlink" href="#the-console-does-not-load" title="Permanent link">&para;</a></h2>
-<ul>
-<li>Join the HackKey access point, not your home Wi-Fi.</li>
-<li>Open <code>http://192.168.4.1/</code> with <code>http</code>.</li>
-<li>If the phone shows a captive page, choose to stay on the network, then open the address.</li>
-</ul>
-<h2 id="serial-is-quiet">Serial is quiet<a class="headerlink" href="#serial-is-quiet" title="Permanent link">&para;</a></h2>
-<p>USB CDC On Boot shares the port with HID. Press RESET and watch the boot banner. The <strong>Line</strong> page in the console shows the same log family.</p>
-<h2 id="sd-card-is-missing">SD card is missing<a class="headerlink" href="#sd-card-is-missing" title="Permanent link">&para;</a></h2>
-<ul>
-<li>Use FAT32.</li>
-<li>Confirm the pinout: CS 10, MOSI 11, CLK 12, MISO 13.</li>
-<li>Wait a few seconds after boot, then use <strong>Library → Check SD card</strong>.</li>
-</ul>
-<h2 id="led-colors-look-wrong">LED colors look wrong<a class="headerlink" href="#led-colors-look-wrong" title="Permanent link">&para;</a></h2>
-<p>Set <code>RGB_USE_GRB</code> to <code>0</code> in <code>config/board_config.h</code> if red and green are swapped.</p>
-<h2 id="upload-fails">Upload fails<a class="headerlink" href="#upload-fails" title="Permanent link">&para;</a></h2>
-<p>Hold <strong>BOOT</strong>, tap <strong>RESET</strong>, release <strong>BOOT</strong>, and upload again. Use a data cable and the board settings in <a href="../getting-started/">Getting started</a>.</p>
+<p>Wi-Fi is 2.4 GHz only. Transmit labs are for networks and computers you own or have written permission to test.</p>
 
 
 
@@ -1049,31 +1092,15 @@
       
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
-          
-          <a href="../examples/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Examples">
-            <div class="md-footer__button md-icon">
-              
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
-            </div>
-            <div class="md-footer__title">
-              <span class="md-footer__direction">
-                Previous
-              </span>
-              <div class="md-ellipsis">
-                Examples
-              </div>
-            </div>
-          </a>
-        
         
           
-          <a href="../authorized-use/" class="md-footer__link md-footer__link--next" aria-label="Next: Authorized use">
+          <a href="getting-started/" class="md-footer__link md-footer__link--next" aria-label="Next: Overview">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Authorized use
+                Overview
               </div>
             </div>
             <div class="md-footer__button md-icon">
@@ -1114,10 +1141,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.top", "navigation.footer", "navigation.indexes", "search.suggest", "search.highlight", "content.code.copy", "toc.follow"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.top", "navigation.footer", "navigation.indexes", "search.suggest", "search.highlight", "content.code.copy", "toc.follow"], "search": "assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      <script src="assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>
